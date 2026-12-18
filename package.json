@@ -9,7 +9,7 @@
     "cache-prune": "tsx src/cli/prune-cache-command.ts",
     "register-index": "tsx src/cli/register-index-command.ts",
     "site-prepare": "tsx src/cli/prepare-site-command.ts",
-    "site-build": "tsx ./node_modules/.bin/eleventy --config=eleventy.config.ts",
+    "site-build": "tsx src/cli/build-site-command.ts",
     "site-serve": "tsx ./node_modules/.bin/eleventy --config=eleventy.config.ts --serve",
     "lint": "npm run lint-biome && npm run lint-ts && npm run lint-secretlint",
     "lint-biome": "biome check --write",
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-fetch": "^6.0.1",
-    "@11ty/eleventy-img": "^5.0.0",
+    "@11ty/eleventy-img": "^7.1.1",
     "@biomejs/biome": "^1.9.4",
     "@secretlint/core": "^13.1.0",
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
@@ -51,9 +51,9 @@
     "clean-css": "^5.3.3",
     "dayjs": "^1.11.23",
     "fast-xml-parser": "^5.12.1",
-    "feed": "^5.2.1",
+    "feed": "^6.0.0",
     "flat-cache": "^6.1.23",
-    "googleapis": "^176.0.0",
+    "googleapis": "^182.0.0",
     "html-minifier-terser": "^7.2.0",
     "log4js": "^6.9.1",
     "open-graph-scraper": "^6.13.0",
@@ -61,10 +61,11 @@
     "secretlint": "^13.1.0",
     "sharp-ico": "^0.1.5",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.12"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "npm": ">=11.21.3"
   }
 }
