@@ -69,6 +69,7 @@ export const FEED_INFO_LIST: FeedInfo[] = createFeedInfoList([
   ['WWW WATCH', 'https://feeds.feedburner.com/wacth'],
   ['PYMNTS.com', 'https://www.pymnts.com/feed/'],
   ['PublicKey', 'https://www.publickey1.jp/atom.xml'],
+  ['情報の灯台', 'https://joho-todai.com/rss/'],
   ["O'Reilly Radar", 'https://feeds.feedburner.com/oreilly/radar/atom'],
   ['Developers.IO', 'https://dev.classmethod.jp/feed/'],
 
