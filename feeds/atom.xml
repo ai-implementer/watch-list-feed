@@ -1,0 +1,1649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://feeds.implementer.net/</id>
+    <title>テックブログRSS</title>
+    <updated>2027-01-02T07:21:14.014Z</updated>
+    <generator>ai-implementer/watch-list-feed</generator>
+    <link rel="alternate" href="https://feeds.implementer.net/"/>
+    <link rel="self" href="https://feeds.implementer.net/feeds/atom.xml"/>
+    <subtitle>テックブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://feeds.implementer.net/images/icon.png</logo>
+    <icon>https://feeds.implementer.net/images/favicon.ico</icon>
+    <rights>ai-implementer/watch-list-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[My AI Predictions for 2027 | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</id>
+        <link href="https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!j4-T!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5261aed-b4f8-4b1d-afd8-922cb822437e_3000x3000.png" type="image/png"/>
+        <updated>2027-01-02T05:12:57.000Z</updated>
+        <summary type="html"><![CDATA[Happy New Year!]]></summary>
+        <content type="html"><![CDATA[Happy New Year!]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <published>2027-01-02T05:12:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[アップデート] Kiro Crew v0.18.0 で schedule ツールが追加され、指定した時間にエージェントが同じチャットで作業を再開させれるようになりました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/kirocrew-v0180-sheduletool/</id>
+        <link href="https://dev.classmethod.jp/articles/kirocrew-v0180-sheduletool/"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/ct0aopd36mqt/4uTbTE9O9jUJCOs80dZ0Ao/e2da592b5eaaad0f5993d6ff64a12467/aws-kiro.png" type="image/png"/>
+        <updated>2027-01-02T03:51:09.000Z</updated>
+        <summary type="html"><![CDATA[cron_add と異なり、元のセッションで再開できる]]></summary>
+        <content type="html"><![CDATA[cron_add と異なり、元のセッションで再開できる]]></content>
+        <author>
+            <name>いわさ</name>
+        </author>
+        <published>2027-01-02T03:51:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[翻訳と推論をつなぐパイプラインで、途中結果を失わずに再開する設計メモ | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/thumbsai/articles/aff16f27a07919</id>
+        <link href="https://zenn.dev/thumbsai/articles/aff16f27a07919"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--40YHFezX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25BF%25BB%25E8%25A8%25B3%25E3%2581%25A8%25E6%258E%25A8%25E8%25AB%2596%25E3%2582%2592%25E3%2581%25A4%25E3%2581%25AA%25E3%2581%2590%25E3%2583%2591%25E3%2582%25A4%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%25A7%25E3%2580%2581%25E9%2580%2594%25E4%25B8%25AD%25E7%25B5%2590%25E6%259E%259C%25E3%2582%2592%25E5%25A4%25B1%25E3%2582%258F%25E3%2581%259A%25E3%2581%25AB%25E5%2586%258D%25E9%2596%258B%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Joce%2520Deri%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdC5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T01:28:29.000Z</updated>
+        <summary type="html"><![CDATA[外国語の問い合わせを日本語に翻訳し、その訳文を言語モデルに渡して要約や分類を作る。こうしたアプリでは、最後の要約が表示されなかったとき、どこからやり直すべきかが問題になります。最初から全部を送り直せば実装は簡単ですが、すでに得られた訳文まで捨てることになります。 この記事は、公開されている状態ページを外側から読み、利用者側のアプリをどう設計するかを考えるメモです。各サービスのソースコードや内部構成]]></summary>
+        <content type="html"><![CDATA[外国語の問い合わせを日本語に翻訳し、その訳文を言語モデルに渡して要約や分類を作る。こうしたアプリでは、最後の要約が表示されなかったとき、どこからやり直すべきかが問題になります。最初から全部を送り直せば実装は簡単ですが、すでに得られた訳文まで捨てることになります。 この記事は、公開されている状態ページを外側から読み、利用者側のアプリをどう設計するかを考えるメモです。各サービスのソースコードや内部構成は参照していません。以下のコードと図は架空のアプリに対する設計案であり、実際の障害や検証結果を記録したものではありません。 翻訳にはDeepL（deepl.com）、推論にはGroq（groq....]]></content>
+        <author>
+            <name>Joce Deri</name>
+        </author>
+        <published>2027-01-02T01:28:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[StrataでQwen4-35B-A3Bを実測：RTX 4070 12GB＋RAM 32GBで約100 tok/s | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb</id>
+        <link href="https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--2qstggLs--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Strata%25E3%2581%25A7Qwen4-35B-A3B%25E3%2582%2592%25E5%25AE%259F%25E6%25B8%25AC%25EF%25BC%259ARTX%25204070%252012GB%25EF%25BC%258BRAM%252032GB%25E3%2581%25A7%25E7%25B4%2584100%2520tok%252Fs%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABAI%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA5YzMwYmNkZGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T01:15:30.000Z</updated>
+        <summary type="html"><![CDATA[12GBのGPUとRAM 32GBのPCで、35B級のMoEモデルはどのくらいの速さで動くのか。 GeForce RTX 4070 12GBで、Qwen4-35B-A3Bを動かして測りました。 使ったのは、Windowsネイティブの推論ランタイム「Strata」の0.2.28。CompactとBalancedの2つのパックのうち、主にCompactパックでの記録です。 この記事は、ブログの本編を短]]></summary>
+        <content type="html"><![CDATA[12GBのGPUとRAM 32GBのPCで、35B級のMoEモデルはどのくらいの速さで動くのか。 GeForce RTX 4070 12GBで、Qwen4-35B-A3Bを動かして測りました。 使ったのは、Windowsネイティブの推論ランタイム「Strata」の0.2.28。CompactとBalancedの2つのパックのうち、主にCompactパックでの記録です。 この記事は、ブログの本編を短くまとめた要約版。本編へのリンクは最後に置いた。 生成は約100 tok/s：3回の中央値で96.6〜104.3 MTPはオフから試す：思考オフでは、3問ともMTPオフのほうが速い。思考オンでは...]]></content>
+        <author>
+            <name>ローカルAIラボ</name>
+        </author>
+        <published>2027-01-02T01:15:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIは単価を計算できても、最安の商品を選ぶとは限らない | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/paxdare_labo/articles/coffee-ai-unit-price</id>
+        <link href="https://zenn.dev/paxdare_labo/articles/coffee-ai-unit-price"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--go0GWQw3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AF%25E5%258D%2598%25E4%25BE%25A1%25E3%2582%2592%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E6%259C%2580%25E5%25AE%2589%25E3%2581%25AE%25E5%2595%2586%25E5%2593%2581%25E3%2582%2592%25E9%2581%25B8%25E3%2581%25B6%25E3%2581%25A8%25E3%2581%25AF%25E9%2599%2590%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E5%2588%2586%25E6%259E%2590%25E6%2599%25AE%25E5%258F%258A%25E6%258E%25A8%25E9%2580%25B2%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQxYmE5YWU1NDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T01:12:00.000Z</updated>
+        <summary type="html"><![CDATA[おはようございます。 今日気になった論文です。 4.99ドルで10オンスのコーヒーと、5.00ドルで11オンスのコーヒー。袋の価格なら前者、重量あたりの価格なら後者が安くなります。買い物エージェントに「お得な方を選んで」と頼んだとき、どちらを比較してほしいのかは、指示からは決まりません。 Davood WadiとYu Maは、コーヒーを選ぶ模擬実験で、AIがどの商品情報を取得し、最後に何を選ぶかを]]></summary>
+        <content type="html"><![CDATA[おはようございます。 今日気になった論文です。 4.99ドルで10オンスのコーヒーと、5.00ドルで11オンスのコーヒー。袋の価格なら前者、重量あたりの価格なら後者が安くなります。買い物エージェントに「お得な方を選んで」と頼んだとき、どちらを比較してほしいのかは、指示からは決まりません。 Davood WadiとYu Maは、コーヒーを選ぶ模擬実験で、AIがどの商品情報を取得し、最後に何を選ぶかを調べました。さらに別の実験では、各商品の計算結果も選択と同時に報告させています。買い物AIを評価するうえで、この三つを分けると、推薦が変わったときにどこを調べるべきかが見えてきます。原著 v2 ...]]></content>
+        <author>
+            <name>データ分析普及推進研究所</name>
+        </author>
+        <published>2027-01-02T01:12:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIの確率を実データで直したら、かえって悪くなった | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/yuki_h_94/articles/decision-layer-app-03-learning-from-records</id>
+        <link href="https://zenn.dev/yuki_h_94/articles/decision-layer-app-03-learning-from-records"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--DkA-bul9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E7%25A2%25BA%25E7%258E%2587%25E3%2582%2592%25E5%25AE%259F%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25A7%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2581%258B%25E3%2581%2588%25E3%2581%25A3%25E3%2581%25A6%25E6%2582%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yuki%2520H%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdjMDEyNzExNzcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T01:05:28.000Z</updated>
+        <summary type="html"><![CDATA[前の記事の最後に、宿題が残りました。 メモからタスクを取り出すアプリで、AIが返した確率を損失表に通して、追加・確認待ち・除くを決めています。ところが、間違って追加したときの損を5分に大きくした損失表では、「0.5で切るだけ」の方法に負けました（116件で、102.5分 対 52分）。原因は、「内容も合っている確率は80%」という、私が置いた仮の値が外れていたことです。実際は、本物のタスク74件の]]></summary>
+        <content type="html"><![CDATA[前の記事の最後に、宿題が残りました。 メモからタスクを取り出すアプリで、AIが返した確率を損失表に通して、追加・確認待ち・除くを決めています。ところが、間違って追加したときの損を5分に大きくした損失表では、「0.5で切るだけ」の方法に負けました（116件で、102.5分 対 52分）。原因は、「内容も合っている確率は80%」という、私が置いた仮の値が外れていたことです。実際は、本物のタスク74件のうち72件、97%でした。 仮の値は、どのアプリでも最初は外れています。使いながら、記録で直せるでしょうか。 この記事では、確認の答えを記録として数えて、確率を直す仕組みを書きます。最初の設計は...]]></content>
+        <author>
+            <name>Yuki H</name>
+        </author>
+        <published>2027-01-02T01:05:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Frappe Gantt 1.2 を製品に組み込んで踏んだ落とし穴まとめ | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/sakimiterra/articles/8dd46180b7b4b7</id>
+        <link href="https://zenn.dev/sakimiterra/articles/8dd46180b7b4b7"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Xdosh2cA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Frappe%2520Gantt%25201.2%2520%25E3%2582%2592%25E8%25A3%25BD%25E5%2593%2581%25E3%2581%25AB%25E7%25B5%2584%25E3%2581%25BF%25E8%25BE%25BC%25E3%2582%2593%25E3%2581%25A7%25E8%25B8%258F%25E3%2582%2593%25E3%2581%25A0%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sakimiterra%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VjZTE0MWQ0NDguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T01:00:05.000Z</updated>
+        <summary type="html"><![CDATA[工程管理ツールのガントチャートに、Frappe Gantt（MIT）を使っています。軽くて見た目もきれいで、ドラッグでの移動や端の伸縮も最初から入っているので、選んでよかったと思っています。 ただ、デモで触るのと製品に組み込むのとでは話が違って、けっこう落とし穴を踏みました。同じライブラリを使う方向けに、まとめて書いておきます。 対象は 1.2.2 です。ソースを読んで確かめたものと、実際に踏んだ]]></summary>
+        <content type="html"><![CDATA[工程管理ツールのガントチャートに、Frappe Gantt（MIT）を使っています。軽くて見た目もきれいで、ドラッグでの移動や端の伸縮も最初から入っているので、選んでよかったと思っています。 ただ、デモで触るのと製品に組み込むのとでは話が違って、けっこう落とし穴を踏みました。同じライブラリを使う方向けに、まとめて書いておきます。 対象は 1.2.2 です。ソースを読んで確かめたものと、実際に踏んだものだけを書いています。 一番大事なものから書きます。 バーのラベル（bar.js の draw_label）と、ポップアップのタイトル・サブタイトル・詳細（popup.js の set_tit...]]></content>
+        <author>
+            <name>sakimiterra</name>
+        </author>
+        <published>2027-01-02T01:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに本番を壊させない安全設計の実録 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/ai_jikkencho/books/ai-safety-rails-python</id>
+        <link href="https://zenn.dev/ai_jikkencho/books/ai-safety-rails-python"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--cKNpZ0YT--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci8yZWFmMzA1ODkyLnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE" type="image/jpg"/>
+        <updated>2027-01-02T00:36:34.000Z</updated>
+        <summary type="html"><![CDATA[メモリ8GBのWindowsノートPCで、承認ゲート・隔離検証・予算予約台帳・主要5社API横並び実測（計5.78円）をPythonで構築した全記録。]]></summary>
+        <content type="html"><![CDATA[メモリ8GBのWindowsノートPCで、承認ゲート・隔離検証・予算予約台帳・主要5社API横並び実測（計5.78円）をPythonで構築した全記録。]]></content>
+        <author>
+            <name>ひとり仕事のAI実験帖</name>
+        </author>
+        <published>2027-01-02T00:36:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Grafana] Ductus で、DynamoDB を読むときの消費 RCU と打ち切りを、ダッシュボードで見えるようにしてみました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-consumed-rcu-truncation-dashboard/</id>
+        <link href="https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-consumed-rcu-truncation-dashboard/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1794694548/eyecatch/voyfgrlmjjwcswviu8xi.png" type="image/png"/>
+        <updated>2027-01-02T00:32:30.000Z</updated>
+        <summary type="html"><![CDATA[DynamoDB に溜めた時系列データを Grafana で表示するとき、「このパネルは裏でどれだけ DynamoDB を読んでいるのか」を可視化する方法を紹介します。Ductus の API が返すメタ情報と Lambda のログを活用して、消費 RCU と打ち切りの状況を同じ画面で監視できるダッシュボードを作ってみました。]]></summary>
+        <content type="html"><![CDATA[DynamoDB に溜めた時系列データを Grafana で表示するとき、「このパネルは裏でどれだけ DynamoDB を読んでいるのか」を可視化する方法を紹介します。Ductus の API が返すメタ情報と Lambda のログを活用して、消費 RCU と打ち切りの状況を同じ画面で監視できるダッシュボードを作ってみました。]]></content>
+        <author>
+            <name>SIN@製造BT部</name>
+        </author>
+        <published>2027-01-02T00:32:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8GBノートPCで自律開発チームを組み主要5社APIを計5.78円で横並び実測した全記録 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/ai_jikkencho/articles/ai-5-provider-bench-real-log</id>
+        <link href="https://zenn.dev/ai_jikkencho/articles/ai-5-provider-bench-real-log"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--a9g--qBN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:8GB%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E3%2581%25A7%25E8%2587%25AA%25E5%25BE%258B%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E7%25B5%2584%25E3%2581%25BF%25E4%25B8%25BB%25E8%25A6%25815%25E7%25A4%25BEAPI%25E3%2582%2592%25E8%25A8%25885.78%25E5%2586%2586%25E3%2581%25A7%25E6%25A8%25AA%25E4%25B8%25A6%25E3%2581%25B3%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%2597%25E3%2581%259F%25E5%2585%25A8%25E8%25A8%2598%25E9%258C%25B2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B2%25E3%2581%25A8%25E3%2582%258A%25E4%25BB%2595%25E4%25BA%258B%25E3%2581%25AEAI%25E5%25AE%259F%25E9%25A8%2593%25E5%25B8%2596%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzFueE5MNGNJX2x3QTFtZWRvZDJmcTVBOG1mQ3BiLXRSdHQtT05jTzkzYmlqeXNRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T00:20:34.000Z</updated>
+        <summary type="html"><![CDATA[SNSを開けば「AIエージェントで完全自動化！」「月収〇〇万円！」といった投稿が流れてきます。 でも、手元の メモリ 8GB の普通の Windows ノート PC で実際に「自分の仕事を任せる AI チーム」を作ってみると、現実はもっと泥臭いものでした。 ローカル LLM（0円）に複数ファイルの改修を頼んだら 180秒超でタイムアウト。 X API を試したら min_faves が使えず HT]]></summary>
+        <content type="html"><![CDATA[SNSを開けば「AIエージェントで完全自動化！」「月収〇〇万円！」といった投稿が流れてきます。 でも、手元の メモリ 8GB の普通の Windows ノート PC で実際に「自分の仕事を任せる AI チーム」を作ってみると、現実はもっと泥臭いものでした。 ローカル LLM（0円）に複数ファイルの改修を頼んだら 180秒超でタイムアウト。 X API を試したら min_faves が使えず HTTP 400。 Grok の検索 API を呼んだら、自分の正規表現の2階層漏れで抽出 0 件。 せっかく試作した「見積シミュレーター」も、冷静に見れば AIに10秒で代替される薄すぎるツールで...]]></content>
+        <author>
+            <name>ひとり仕事のAI実験帖</name>
+        </author>
+        <published>2027-01-02T00:20:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[0.6B のオンデバイス LLM に日本語を書かせない。番号を選ぶ係にした設計 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/herosoundiy/articles/fd8e6e44c55e71</id>
+        <link href="https://zenn.dev/herosoundiy/articles/fd8e6e44c55e71"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--xABTweGk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:0.6B%2520%25E3%2581%25AE%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2590%25E3%2582%25A4%25E3%2582%25B9%2520LLM%2520%25E3%2581%25AB%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2582%2592%25E6%259B%25B8%25E3%2581%258B%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2582%25E7%2595%25AA%25E5%258F%25B7%25E3%2582%2592%25E9%2581%25B8%25E3%2581%25B6%25E4%25BF%2582%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B5%25E3%2582%25A6%25E3%2583%25B3%25EF%25BD%259Cherosoundiy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0Q4STFuMmJldmpxVGxzSDBYek9JWVZqTkFLMDFUNEF3dERoRGpIbjdNdFlNNFMwND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-02T00:08:05.000Z</updated>
+        <summary type="html"><![CDATA[喫茶店のマスターに話しかけたら、こう返ってきました。端末の中で動く小さな LLM に、返事を書かせていたときの出力です。 作っているのは「純喫茶ラルゴ」という、プロジェクトマネージャー向けの Android / iOS アプリです。カウンター席に座って仕事の話をすると、ジンベエザメのマスターが返事をしてくれます。アプリの成り立ちは note に書きました。 いまのマスターは、おかしな日本語を話しま]]></summary>
+        <content type="html"><![CDATA[喫茶店のマスターに話しかけたら、こう返ってきました。端末の中で動く小さな LLM に、返事を書かせていたときの出力です。 作っているのは「純喫茶ラルゴ」という、プロジェクトマネージャー向けの Android / iOS アプリです。カウンター席に座って仕事の話をすると、ジンベエザメのマスターが返事をしてくれます。アプリの成り立ちは note に書きました。 いまのマスターは、おかしな日本語を話しません。モデルが賢くなったからではなく、端末のモデルに文章を書かせるのをやめたからです。返事はあらかじめ用意しておき、端末の LLM には候補の番号を 1 つ選ばせています。 この記事は、そこに行...]]></content>
+        <author>
+            <name>サウン｜herosoundiy</name>
+        </author>
+        <published>2027-01-02T00:08:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[独自の回答ルールは採点できる？AgentCore Evaluationsのカスタム評価器で検証してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/agentcore-evaluations-custom-evaluator-answer-rules/</id>
+        <link href="https://dev.classmethod.jp/articles/agentcore-evaluations-custom-evaluator-answer-rules/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790875048/eyecatch/edq4dfptctqlcwjhffhs.png" type="image/png"/>
+        <updated>2027-01-02T00:00:22.000Z</updated>
+        <summary type="html"><![CDATA[Amazon Bedrock AgentCore Evaluationsのカスタム評価器で、AIエージェントの回答が自社の回答ルールを守っているかを採点しました。ルールを守った回答と破った回答で点数が分かれるか、組み込みの評価器の点数とどう違うかを検証したので紹介します。]]></summary>
+        <content type="html"><![CDATA[Amazon Bedrock AgentCore Evaluationsのカスタム評価器で、AIエージェントの回答が自社の回答ルールを守っているかを採点しました。ルールを守った回答と破った回答で点数が分かれるか、組み込みの評価器の点数とどう違うかを検証したので紹介します。]]></content>
+        <author>
+            <name>斉藤 武蔵 / Musashi Saito</name>
+        </author>
+        <published>2027-01-02T00:00:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 in LLMs: The year of tools in a loop | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
+        <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2027/imagination-class-models.webp" type="image/webp"/>
+        <updated>2027-01-01T23:58:18.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software dev]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a &lt;em&gt;lot&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;This post is]]></content>
+        <published>2027-01-01T23:58:18.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[祖父のスマホをClaude Codeと掃除した話【冬休み】 | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/claude-code-grandpa-phone-cleanup/</id>
+        <link href="https://dev.classmethod.jp/articles/claude-code-grandpa-phone-cleanup/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798847262/eyecatch/hbewsaggozqaohvrswvm.png" type="image/png"/>
+        <updated>2027-01-01T23:55:44.000Z</updated>
+        <summary type="html"><![CDATA[スッキリ！]]></summary>
+        <content type="html"><![CDATA[スッキリ！]]></content>
+        <author>
+            <name>川原征大</name>
+        </author>
+        <published>2027-01-01T23:55:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMの「ランダム」はなぜ偏るのか。min_pと温度の順番を、llama.cpp・Ollama・vLLM・Transformersで比べる | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/yellowback/articles/llm-random-sampling-engines</id>
+        <link href="https://zenn.dev/yellowback/articles/llm-random-sampling-engines"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--hlRFfTV3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LLM%25E3%2581%25AE%25E3%2580%258C%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25A0%25E3%2580%258D%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259C%25E5%2581%258F%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25E3%2580%2582min_p%25E3%2581%25A8%25E6%25B8%25A9%25E5%25BA%25A6%25E3%2581%25AE%25E9%25A0%2586%25E7%2595%25AA%25E3%2582%2592%25E3%2580%2581llama.cpp%25E3%2583%25BBOllama%25E3%2583%25BBvLLM%25E3%2583%25BBTran...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ono%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM3YTg3ZjRhZmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T23:39:41.000Z</updated>
+        <summary type="html"><![CDATA[手元の LLM（Muse Glimmer 1.5 30B、4bit、llama.cpp）におみくじを500回以上引かせたところ、凶と大凶は 0回 でした。サイコロは100回のうち75回が4です。 「温度を上げれば直るのでは」「エンジンが違えば変わるのでは」と思い、確率の中身を見て確かめました。 主な原因は モデルの確率の偏り。凶の確率は平均 0.06% しかない llama.cpp と Ollam]]></summary>
+        <content type="html"><![CDATA[手元の LLM（Muse Glimmer 1.5 30B、4bit、llama.cpp）におみくじを500回以上引かせたところ、凶と大凶は 0回 でした。サイコロは100回のうち75回が4です。 「温度を上げれば直るのでは」「エンジンが違えば変わるのでは」と思い、確率の中身を見て確かめました。 主な原因は モデルの確率の偏り。凶の確率は平均 0.06% しかない llama.cpp と Ollama は、標準設定でその 0.06% も 0% にする llama.cpp では温度が 最後 に効くので、温度を上げても切り捨てられた候補は戻らない vLLM と Transformers は温度...]]></content>
+        <author>
+            <name>ono</name>
+        </author>
+        <published>2027-01-01T23:39:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小型モデルに仕事をさせると出力が崩れる。172 MB判断モデルと510 MB図解モデルの失敗と回避策 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/youshin/articles/syki-decision-diagram-model-story</id>
+        <link href="https://zenn.dev/youshin/articles/syki-decision-diagram-model-story"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--R10mUkHD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25B0%258F%25E5%259E%258B%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25AB%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E5%2587%25BA%25E5%258A%259B%25E3%2581%258C%25E5%25B4%25A9%25E3%2582%258C%25E3%2582%258B%25E3%2580%2582172%2520MB%25E5%2588%25A4%25E6%2596%25AD%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25A8510%2520MB%25E5%259B%25B3%25E8%25A7%25A3%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25AE%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%25A8%25E5%259B%259E%25E9%2581%25BF%25E7%25AD%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:syki%253A%253Asok%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JhODAwOTU3NGEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T23:35:00.000Z</updated>
+        <summary type="html"><![CDATA[syki は、思いついた瞬間に開いて書ける、ローカルファーストの Markdown スクラッチパッドです。メモはクラウドに送らず、補完・判断・整形は手元の小型モデル群が担当します。 GitHub: 小型のローカル LLM を実用アプリに組み込むと、「賢さ」より先に「出力フォーマットが崩れる問題」 に必ずぶつかります。 会議メモを図にしたいのに、図の構文が壊れてプレビューに出ない。入力の行き先を分類]]></summary>
+        <content type="html"><![CDATA[syki は、思いついた瞬間に開いて書ける、ローカルファーストの Markdown スクラッチパッドです。メモはクラウドに送らず、補完・判断・整形は手元の小型モデル群が担当します。 GitHub: 小型のローカル LLM を実用アプリに組み込むと、「賢さ」より先に「出力フォーマットが崩れる問題」 に必ずぶつかります。 会議メモを図にしたいのに、図の構文が壊れてプレビューに出ない。入力の行き先を分類させたいのに、余計な前置きが付いてプログラムが読めない。どちらも、モデルの知識不足ではなく、出力の形を守らせる負担 が原因でした。 今回は、syki の 2 つの超小型モデル——判断用の syk...]]></content>
+        <author>
+            <name>syki::sok</name>
+        </author>
+        <published>2027-01-01T23:35:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[行と列の集計だけで8割当たる？ Pythonで評価問題の抜け道を再現する | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/shinyahayakawa/articles/799e38e0849ed2</id>
+        <link href="https://zenn.dev/shinyahayakawa/articles/799e38e0849ed2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ROqzYXGg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A1%258C%25E3%2581%25A8%25E5%2588%2597%25E3%2581%25AE%25E9%259B%2586%25E8%25A8%2588%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A78%25E5%2589%25B2%25E5%25BD%2593%25E3%2581%259F%25E3%2582%258B%25EF%25BC%259F%2520Python%25E3%2581%25A7%25E8%25A9%2595%25E4%25BE%25A1%25E5%2595%258F%25E9%25A1%258C%25E3%2581%25AE%25E6%258A%259C%25E3%2581%2591%25E9%2581%2593%25E3%2582%2592%25E5%2586%258D%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shin%25EF%25BD%259C%25E4%25BC%259A%25E7%25A4%25BE%25E7%25B5%258C%25E5%2596%25B6%25EF%25BC%258FLLM%25E7%258B%25AC%25E7%25AB%258B%25E7%25A0%2594%25E7%25A9%25B6%25E8%2580%2585%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS05pbHRaM1gyendtWjRqUG9TXy1zTVNJREFuUTBiN2pIVGRFUDQ2QU1EWGJBVnR3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T23:15:15.000Z</updated>
+        <summary type="html"><![CDATA[「正解は、アオイですか？」 「違います。もう一度だけ答えていいですよ」 このとき、次のどちらの問題を引いていたらうれしいでしょうか。表の数字は、最初に答える直前の、各人が正解である確率です。 最初にアオイを選ぶのは、どちらの問題でも最善の手です。正答率も同じ50%です。 でも、外れた瞬間に差が出ます。Aなら、もうレンしかいません。Bでは、まだレンとソラの二択が残っています。 1回目の正答率だけを記]]></summary>
+        <content type="html"><![CDATA[「正解は、アオイですか？」 「違います。もう一度だけ答えていいですよ」 このとき、次のどちらの問題を引いていたらうれしいでしょうか。表の数字は、最初に答える直前の、各人が正解である確率です。 最初にアオイを選ぶのは、どちらの問題でも最善の手です。正答率も同じ50%です。 でも、外れた瞬間に差が出ます。Aなら、もうレンしかいません。Bでは、まだレンとソラの二択が残っています。 1回目の正答率だけを記録したら、この違いは消えてしまいます。 LLMの評価問題を作るところから始めた私の研究は、やがて、こんな問いに変わりました。 一発で当てにくい問題を、できる限りうまく作ったとする。そのとき、答え...]]></content>
+        <author>
+            <name>shin｜会社経営／LLM独立研究者</name>
+        </author>
+        <published>2027-01-01T23:15:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[家の書類を AI に読ませると月いくらかかる？ 処理ごとの単価と、費用の 9 割を占めた一括処理 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/hiroyamayu/articles/ai-nas-running-cost</id>
+        <link href="https://zenn.dev/hiroyamayu/articles/ai-nas-running-cost"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--0y-7aPv7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%25B6%25E3%2581%25AE%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%2592%2520AI%2520%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E6%259C%2588%25E3%2581%2584%25E3%2581%258F%25E3%2582%2589%25E3%2581%258B%25E3%2581%258B%25E3%2582%258B%25EF%25BC%259F%2520%25E5%2587%25A6%25E7%2590%2586%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AE%25E5%258D%2598%25E4%25BE%25A1%25E3%2581%25A8%25E3%2580%2581%25E8%25B2%25BB%25E7%2594%25A8%25E3%2581%25AE%25209%2520%25E5%2589%25B2%25E3%2582%2592%25E5%258D%25A0%25E3%2582%2581%25E3%2581%259F%25E4%25B8%2580%25E6%258B%25AC%25E5%2587%25A6%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25BA%2583%25E5%25B1%25B1%25E3%2582%2586%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhMWFhNjczOTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T23:00:05.000Z</updated>
+        <summary type="html"><![CDATA[家の書類やお便りを AI に読ませる仕組みを作ろうとして、いちばん気になったのは「毎月いくらかかるのか」でした。 わが家では、スキャンした書類を自宅の NAS に集め、Gemini に名付け・予定の取り出し・カレンダーの判定をさせています。この記事は、Gemini の請求と NAS の実行記録を突き合わせて、何にいくらかかったかを機能ごとに数えた記録です。自分の家の月額を見積もるときの材料にしてく]]></summary>
+        <content type="html"><![CDATA[家の書類やお便りを AI に読ませる仕組みを作ろうとして、いちばん気になったのは「毎月いくらかかるのか」でした。 わが家では、スキャンした書類を自宅の NAS に集め、Gemini に名付け・予定の取り出し・カレンダーの判定をさせています。この記事は、Gemini の請求と NAS の実行記録を突き合わせて、何にいくらかかったかを機能ごとに数えた記録です。自分の家の月額を見積もるときの材料にしてください。 処理ごとの単価（名付け・予定の取り出し・カレンダーの判定・採点など） 自分の家の月額を見積もる式 費用が膨らんだ原因と、安くしてはいけなかったところ 2027 年 1 月の単価の値上げ...]]></content>
+        <author>
+            <name>広山ゆう</name>
+        </author>
+        <published>2027-01-01T23:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MCPの出力全文をLLMに読ませない：固定手順JSON＋要約返却のシーケンスランナーを作った | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/semjin/articles/d545ef8e1360de</id>
+        <link href="https://zenn.dev/semjin/articles/d545ef8e1360de"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--tum_SJt6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:MCP%25E3%2581%25AE%25E5%2587%25BA%25E5%258A%259B%25E5%2585%25A8%25E6%2596%2587%25E3%2582%2592LLM%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25EF%25BC%259A%25E5%259B%25BA%25E5%25AE%259A%25E6%2589%258B%25E9%25A0%2586JSON%25EF%25BC%258B%25E8%25A6%2581%25E7%25B4%2584%25E8%25BF%2594%25E5%258D%25B4%25E3%2581%25AE%25E3%2582%25B7%25E3%2583%25BC%25E3%2582%25B1%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%258A%25E3%2583%25BC%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BB%25E3%2583%25A0%25E3%2582%25B8%25E3%2583%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FkZWFhMjIyODQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T22:45:48.000Z</updated>
+        <summary type="html"><![CDATA[MCP（Model Context Protocol）経由でブラウザなどを操作させるとき、今回のように LLM がツールを一手ずつ対話型で呼ぶ構成では、そのたびに出力全文が文脈に入ります。MCP だから常にそうなるわけではありませんが、ページのスナップショットのような大きな出力が何度も返ってくる進め方では、繰り返し読む量がそのままコストになります。 試行錯誤の過程で得た結論は、「コストの正体は M]]></summary>
+        <content type="html"><![CDATA[MCP（Model Context Protocol）経由でブラウザなどを操作させるとき、今回のように LLM がツールを一手ずつ対話型で呼ぶ構成では、そのたびに出力全文が文脈に入ります。MCP だから常にそうなるわけではありませんが、ページのスナップショットのような大きな出力が何度も返ってくる進め方では、繰り返し読む量がそのままコストになります。 試行錯誤の過程で得た結論は、「コストの正体は MCP そのものではなく、LLM が毎手スナップショット全文を読むこと」でした。プロトコルを替える必要はなく、読み方を替えればよい。固定された手順については、そもそも LLM が一手ずつ運転する必...]]></content>
+        <author>
+            <name>セムジン</name>
+        </author>
+        <published>2027-01-01T22:45:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[文系ド素人がローカルLLMをいじった勢いで「磁性流体LoRA」を妄想し、物理法則に殴られてリアルタイム生成ゲーに漂着した話 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/kumanomy/articles/f3de58a05389fd</id>
+        <link href="https://zenn.dev/kumanomy/articles/f3de58a05389fd"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--I23MUr0F--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2596%2587%25E7%25B3%25BB%25E3%2583%2589%25E7%25B4%25A0%25E4%25BA%25BA%25E3%2581%258C%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2582%2592%25E3%2581%2584%25E3%2581%2598%25E3%2581%25A3%25E3%2581%259F%25E5%258B%25A2%25E3%2581%2584%25E3%2581%25A7%25E3%2580%258C%25E7%25A3%2581%25E6%2580%25A7%25E6%25B5%2581%25E4%25BD%2593LoRA%25E3%2580%258D%25E3%2582%2592%25E5%25A6%2584%25E6%2583%25B3%25E3%2581%2597%25E3%2580%2581%25E7%2589%25A9%25E7%2590%2586%25E6%25B3%2595%25E5%2589%2587%25E3%2581%25AB%25E6%25AE%25B4%25E3%2582%2589%25E3%2582%258C%25E3%2581%25A6%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E7%2594%259F%25E6%2588%2590%25E3%2582%25B2%25E3%2583%25BC%25E3%2581%25AB%25E6%25BC%2582...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kumanomy%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UwNTk3NzkwZDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T19:59:21.000Z</updated>
+        <summary type="html"><![CDATA[私はプログラマーではない。技術者でも無い。AIに振り回される観客と呼んだ方が正しい。だからこそ恥じらいもなくこの文章を書き連ねるし、これを書くことで自分が何を理解していて、今後何を知っていきたいのかがわかると思う。もし奇特な方が居ればぜひお付き合いいただければ幸いである。 ーーーーーーー ぶっちゃけ私がLLMについて知ってることは、中で大量の小数点が行列計算されてる事ぐらいであり、なんならそれさえ]]></summary>
+        <content type="html"><![CDATA[私はプログラマーではない。技術者でも無い。AIに振り回される観客と呼んだ方が正しい。だからこそ恥じらいもなくこの文章を書き連ねるし、これを書くことで自分が何を理解していて、今後何を知っていきたいのかがわかると思う。もし奇特な方が居ればぜひお付き合いいただければ幸いである。 ーーーーーーー ぶっちゃけ私がLLMについて知ってることは、中で大量の小数点が行列計算されてる事ぐらいであり、なんならそれさえも間違ってるまであると思うのだが、それでもLLMという技術にトキメキを感じずには居られない。 私が初めて触ったのは2024年の2月ぐらいだった気がする。ちょうどAIが広がり始めた時にいじってみて...]]></content>
+        <author>
+            <name>kumanomy</name>
+        </author>
+        <published>2027-01-01T19:59:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RTX 3090×2で552BのMoEを動かす:効いた設定、効かなかった設定、45秒止まった原因 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/wattoken/articles/ce133c54db5e1c</id>
+        <link href="https://zenn.dev/wattoken/articles/ce133c54db5e1c"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ijo4DUtn--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX%25203090%25C3%25972%25E3%2581%25A7552B%25E3%2581%25AEMoE%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%253A%25E5%258A%25B9%25E3%2581%2584%25E3%2581%259F%25E8%25A8%25AD%25E5%25AE%259A%25E3%2580%2581%25E5%258A%25B9%25E3%2581%258B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A8%25AD%25E5%25AE%259A%25E3%2580%258145%25E7%25A7%2592%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E5%258E%259F%25E5%259B%25A0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258F%25E3%2581%25A3%25E3%2581%25A8%25E3%2583%25BC%25E3%2581%258F%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWtnQzN6QXJ4cVZ5OFhQQW81ZTh0dmx5WUNpb3B5QzJPRlZ3WlhqNnFPYzdMMUQ3TW5Edz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T19:16:50.000Z</updated>
+        <summary type="html"><![CDATA[RTX 3090を2枚積んだPCで、DeepSeek V4.1 Flash 1214とMistral 5 Nanoを動かし、設定を1つずつ変えて測りました。結論は次のとおりです。 DeepSeekでいちばん効いたのは、モデルの重みをSSDに残さないことと、投機的デコードです。 電力上限の引き上げ、CPUの性能優先、gpu-unlockは、手元では差が小さく、採用しませんでした。 同じコード生成の課]]></summary>
+        <content type="html"><![CDATA[RTX 3090を2枚積んだPCで、DeepSeek V4.1 Flash 1214とMistral 5 Nanoを動かし、設定を1つずつ変えて測りました。結論は次のとおりです。 DeepSeekでいちばん効いたのは、モデルの重みをSSDに残さないことと、投機的デコードです。 電力上限の引き上げ、CPUの性能優先、gpu-unlockは、手元では差が小さく、採用しませんでした。 同じコード生成の課題で、DeepSeekは99 tok/s、Mistralは185 tok/sでした(どちらもGPU 2枚)。Mistralは1枚だと115 tok/sですが、より小さい量子化の派生版なら1枚でも...]]></content>
+        <author>
+            <name>わっとーくん</name>
+        </author>
+        <published>2027-01-01T19:16:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rattleの証明が通ったのに、安全ではなかった話 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/kei013144/articles/d959e6ade2142b</id>
+        <link href="https://zenn.dev/kei013144/articles/d959e6ade2142b"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--UhToZZCM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rattle%25E3%2581%25AE%25E8%25A8%25BC%25E6%2598%258E%25E3%2581%258C%25E9%2580%259A%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E5%25AE%2589%25E5%2585%25A8%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kei013144%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQwYTNiMjIyYTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T19:14:37.000Z</updated>
+        <summary type="html"><![CDATA[前回は次の1行を追いかけました。 Anthropicの言語「Rattle」で作った、Zip解凍ツールrzipの一部です。名前が空なら、0から1を引いてしまいます。手前のバリデーションが空の名前を断っているので、実際には起きません。ただ、その前提は、機械がチェックできる形ではどこにも書かれていませんでした。ランダムに壊した3,000個のZIPも、この行を一度も試していませんでした。 今回から読む方の]]></summary>
+        <content type="html"><![CDATA[前回は次の1行を追いかけました。 Anthropicの言語「Rattle」で作った、Zip解凍ツールrzipの一部です。名前が空なら、0から1を引いてしまいます。手前のバリデーションが空の名前を断っているので、実際には起きません。ただ、その前提は、機械がチェックできる形ではどこにも書かれていませんでした。ランダムに壊した3,000個のZIPも、この行を一度も試していませんでした。 今回から読む方のために、使う言葉だけ先にまとめておきます。 前回は証明を省く近道でビルドし、最後に、証明にかけたらどこを指されるのかを予想して終わりました。今回、実際にかけてみました。先に答え合わせです。 この...]]></content>
+        <author>
+            <name>kei013144</name>
+        </author>
+        <published>2027-01-01T19:14:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/bpf/articles/e8ffddc9bd0ac6</id>
+        <link href="https://zenn.dev/bpf/articles/e8ffddc9bd0ac6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--yvH70_J7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX%25203060%252012GB%2520%25E3%2581%25AE%2520Nemotron%2520Cascade-3%25EF%25BC%259AQ3%25E3%2581%25AF15%25E5%2595%258F%25E4%25B8%25AD8%25E5%2595%258F%25E3%2581%25A7%25E7%25AD%2594%25E3%2581%2588%25E3%2581%258C%25E5%2587%25BA%25E3%2581%259A%252C%2520Q4%25E3%2581%25AF1%25E5%2595%258F%25E3%2581%25A0%25E3%2581%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BpF_BitespotFactor...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRmNGFlZjkzZmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T18:53:19.000Z</updated>
+        <summary type="html"><![CDATA[私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Nemotron-Labs Cascade-3-30B-A3B は, NVIDIA が2026年12月に重みを公開したモデルです（ライセンスは OpenMDW 1.1）.]]></summary>
+        <content type="html"><![CDATA[私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Nemotron-Labs Cascade-3-30B-A3B は, NVIDIA が2026年12月に重みを公開したモデルです（ライセンスは OpenMDW 1.1）. 全体は約316億パラメータで, 1トークンごとに使うのはそのうち約30億の MoE です. NVIDIA は, 自分で道具を使ってコードを書く仕事を売りにしています. GGUF は, bart...]]></content>
+        <author>
+            <name>BpF_BitespotFactory_バイツポットファクトリー</name>
+        </author>
+        <published>2027-01-01T18:53:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MinerUでPDF→Markdown変換を検証したら、日本語フォント混植の英単語が勝手に分割された | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/matsushima_a/articles/day-093-mineru-pdf-markdown-ja-font</id>
+        <link href="https://zenn.dev/matsushima_a/articles/day-093-mineru-pdf-markdown-ja-font"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ADfxdbQJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:MinerU%25E3%2581%25A7PDF%25E2%2586%2592Markdown%25E5%25A4%2589%25E6%258F%259B%25E3%2582%2592%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25B3%25E3%2583%2588%25E6%25B7%25B7%25E6%25A4%258D%25E3%2581%25AE%25E8%258B%25B1%25E5%258D%2598%25E8%25AA%259E%25E3%2581%258C%25E5%258B%259D%25E6%2589%258B%25E3%2581%25AB%25E5%2588%2586%25E5%2589%25B2%25E3%2581%2595%25E3%2582%258C%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:matsu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkY2YwMTZjYWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T18:02:12.000Z</updated>
+        <summary type="html"><![CDATA[GitHub Trending Pythonで89,000star超の opendatalab/MinerU(ライセンスはApache License 2.0ベースの「MinerU Open Source License」。個人の技術検証用途では追加条件に抵触しない)を、GPU・有料APIキーなしのCPU推論で実際に動かした。 見出し・表・箇条書きの構造保持は良好だった一方、デフォルトの auto]]></summary>
+        <content type="html"><![CDATA[GitHub Trending Pythonで89,000star超の opendatalab/MinerU(ライセンスはApache License 2.0ベースの「MinerU Open Source License」。個人の技術検証用途では追加条件に抵触しない)を、GPU・有料APIキーなしのCPU推論で実際に動かした。 見出し・表・箇条書きの構造保持は良好だった一方、デフォルトの auto モード(PDFのテキストレイヤーを直接抽出する経路)では、日本語フォントで組んだ文章中に混在する英単語の中の文字「i」の前後に余分な空白が入り、MinerU が M i nerU のように壊れ...]]></content>
+        <author>
+            <name>matsu</name>
+        </author>
+        <published>2027-01-01T18:02:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI専用言語NX-Sを作った（人間が読めない言語で、ゲームまで書いた話） | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/shikumiatorie/articles/640481d6e7e6cd</id>
+        <link href="https://zenn.dev/shikumiatorie/articles/640481d6e7e6cd"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--VL4SwKXR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E5%25B0%2582%25E7%2594%25A8%25E8%25A8%2580%25E8%25AA%259ENX-S%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%2588%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%258C%25E8%25AA%25AD%25E3%2582%2581%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%2580%25E8%25AA%259E%25E3%2581%25A7%25E3%2580%2581%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25BE%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E5%258C%2596%25E3%2582%25A2%25E3%2583%2588%25E3%2583%25AA%25E3%2582%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTEVLaHlMTjZ5UG91QWZfRllZRlU5Zk5tempQdnBnTVdYWTBfV18xOGd0Q1FHRk45Q0s9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T16:51:35.000Z</updated>
+        <summary type="html"><![CDATA[NX-S というプログラミング言語を作りました。特徴はひとつだけ、「人間が読むための言語ではない」ことです。 人間可読性は設計目標から明示的に外しました。代わりに最適化したのは次の2点です。 生成コスト：LLM が正しいコードを何トークンで書けるか 機械検証可能性：壊れたプログラムを実行前に落とせるか 土台には、協力者が以前に設計した AI / Executor 向け言語 CHA-X/PL があり]]></summary>
+        <content type="html"><![CDATA[NX-S というプログラミング言語を作りました。特徴はひとつだけ、「人間が読むための言語ではない」ことです。 人間可読性は設計目標から明示的に外しました。代わりに最適化したのは次の2点です。 生成コスト：LLM が正しいコードを何トークンで書けるか 機械検証可能性：壊れたプログラムを実行前に落とせるか 土台には、協力者が以前に設計した AI / Executor 向け言語 CHA-X/PL があり、NX-S はその生成面（LLM が実際に書く表面）を進化させたものです。 NX-S は空白区切りのスタック式言語です。全体の形はこうなります。 設計上の要点は次のとおりです。 チェックサム必須...]]></content>
+        <author>
+            <name>仕組み化アトリエ</name>
+        </author>
+        <published>2027-01-01T16:51:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[滑舌悪め×ごにょごにょ話者が gemini-transcribe-live-1 に乗り換えたリアル使用感 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/nqnqce/articles/eee7ac503d9f1f</id>
+        <link href="https://zenn.dev/nqnqce/articles/eee7ac503d9f1f"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--s_QsogY2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25BB%2591%25E8%2588%258C%25E6%2582%25AA%25E3%2582%2581%25C3%2597%25E3%2581%2594%25E3%2581%25AB%25E3%2582%2587%25E3%2581%2594%25E3%2581%25AB%25E3%2582%2587%25E8%25A9%25B1%25E8%2580%2585%25E3%2581%258C%2520gemini-transcribe-live-1%2520%25E3%2581%25AB%25E4%25B9%2597%25E3%2582%258A%25E6%258F%259B%25E3%2581%2588%25E3%2581%259F%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25E4%25BD%25BF%25E7%2594%25A8%25E6%2584%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nqnqce%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0ZDgzODVhYjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T16:49:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、自分の音声メモや実体験をもとに AI を使って下書き・構成を作成したものです。 滑舌悪め×ごにょごにょ話者＆M4 MacBook Air（16GB）の低スペック環境で、音声入力を gemini-transcribe-live-1（SMART モード）に切り替えた AquaVoice にはわずかに及ばないものの十分実用的な精度で、長めに喋っても体感 5 秒くらいで整形されて返ってくる G]]></summary>
+        <content type="html"><![CDATA[この記事は、自分の音声メモや実体験をもとに AI を使って下書き・構成を作成したものです。 滑舌悪め×ごにょごにょ話者＆M4 MacBook Air（16GB）の低スペック環境で、音声入力を gemini-transcribe-live-1（SMART モード）に切り替えた AquaVoice にはわずかに及ばないものの十分実用的な精度で、長めに喋っても体感 5 秒くらいで整形されて返ってくる Google AI Pro の毎月 $10 API クレジット枠内に収まり、追加コスト実質 0 円で回せるのが決め手になった そもそも自分は滑舌が悪い方で、ごにょごにょ話しがちです。そのため、普通...]]></content>
+        <author>
+            <name>nqnqce</name>
+        </author>
+        <published>2027-01-01T16:49:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027 年は Applied AI と Anything Factory の元年になる | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</id>
+        <link href="https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--W3SXhsUo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2027%2520%25E5%25B9%25B4%25E3%2581%25AF%2520Applied%2520AI%2520%25E3%2581%25A8%2520Anything%2520Factory%2520%25E3%2581%25AE%25E5%2585%2583%25E5%25B9%25B4%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2581%2584%25E3%2581%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlYThhYWM1ZDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T16:42:30.000Z</updated>
+        <summary type="html"><![CDATA[記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agen]]></summary>
+        <content type="html"><![CDATA[記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上に Software Factory を作って使っています。 この仕組みは、Slack、Outlook、Issue、Sentry、CloudWatch な...]]></content>
+        <author>
+            <name>りいた</name>
+        </author>
+        <published>2027-01-01T16:42:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【LLMステガノグラフィ】ゴイゴイスーを日本語チャットに隠してみた | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/kinnkinn/articles/dd68cb80dc8708</id>
+        <link href="https://zenn.dev/kinnkinn/articles/dd68cb80dc8708"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--bm4BoQjv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590LLM%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25AC%25E3%2583%258E%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%2595%25E3%2582%25A3%25E3%2580%2591%25E3%2582%25B4%25E3%2582%25A4%25E3%2582%25B4%25E3%2582%25A4%25E3%2582%25B9%25E3%2583%25BC%25E3%2582%2592%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2581%25AB%25E9%259A%25A0%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kinnkinn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y0ODI3YTMxMjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T16:35:40.000Z</updated>
+        <summary type="html"><![CDATA[相手「着いたら最初にどこ行きたい？」 自分「小町通りかな！」 相手「そこってどんなところ？」 自分「昔の街並みが残ってて歩きまわれるし、いいよね！」 相手「歩くなら何か持ってくものある？」 自分「歩きやすい靴と、お菓子でも。」 鎌倉に遊びに行く相談です。個人的には、歩きやすい靴と同じくらいお菓子も大事ですが笑。 実はこれ、今回開発したプログラムで実際に生成した会話の一部です。「自分」の返信をすべて]]></summary>
+        <content type="html"><![CDATA[相手「着いたら最初にどこ行きたい？」 自分「小町通りかな！」 相手「そこってどんなところ？」 自分「昔の街並みが残ってて歩きまわれるし、いいよね！」 相手「歩くなら何か持ってくものある？」 自分「歩きやすい靴と、お菓子でも。」 鎌倉に遊びに行く相談です。個人的には、歩きやすい靴と同じくらいお菓子も大事ですが笑。 実はこれ、今回開発したプログラムで実際に生成した会話の一部です。「自分」の返信をすべて集めると、鎌倉旅行とは別の秘密のメッセージが取り出せるようになっています。 どこに隠れているか、わかりますか？？ 今回は、LLMが文章を作るときの次の言葉の選び方に情報を埋め込んでみました。いわ...]]></content>
+        <author>
+            <name>kinnkinn</name>
+        </author>
+        <published>2027-01-01T16:35:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[React のコンカレントレンダリングが描画を中断・再開する仕組み | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/oosuke3/articles/react-concurrent-rendering-internals</id>
+        <link href="https://zenn.dev/oosuke3/articles/react-concurrent-rendering-internals"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--U6dPcJ4R--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:React%2520%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%258C%25E6%258F%258F%25E7%2594%25BB%25E3%2582%2592%25E4%25B8%25AD%25E6%2596%25AD%25E3%2583%25BB%25E5%2586%258D%25E9%2596%258B%25E3%2581%2599%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ooosuke%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y0ZGU2MWVmZDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T16:17:59.000Z</updated>
+        <summary type="html"><![CDATA[前回の記事「React のコンカレントレンダリングを歴史から理解する」では、コンカレントレンダリングが生まれ、いまの形になるまでの歴史を見てきました。今回は、コンカレントレンダリングが実際にどのような処理をしているのかを深掘りしていきます。 取り上げるのは、React が描画をどうやって途中で止めているのか、そして止めた描画がその後どうなるのかです。React 19.3.1 のソースコードを読み、]]></summary>
+        <content type="html"><![CDATA[前回の記事「React のコンカレントレンダリングを歴史から理解する」では、コンカレントレンダリングが生まれ、いまの形になるまでの歴史を見てきました。今回は、コンカレントレンダリングが実際にどのような処理をしているのかを深掘りしていきます。 取り上げるのは、React が描画をどうやって途中で止めているのか、そして止めた描画がその後どうなるのかです。React 19.3.1 のソースコードを読み、ブラウザーで動かして確かめた内容をもとに説明します。 先に、答えを短くまとめます。 React は描画を小さな作業に分け、約5ミリ秒ごとにブラウザーへ処理を譲ります。 譲っている間に急ぎの更新が...]]></content>
+        <author>
+            <name>ooosuke</name>
+        </author>
+        <published>2027-01-01T16:17:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Grafana] Ductus で、1000 台分の DynamoDB の時系列を表示して、応答時間と RCU を実測してみました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu/</id>
+        <link href="https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1794694548/eyecatch/voyfgrlmjjwcswviu8xi.png" type="image/png"/>
+        <updated>2027-01-01T15:39:59.000Z</updated>
+        <summary type="html"><![CDATA[DynamoDB に溜めた1000台分のデバイスデータをGrafanaで表示する際、応答時間と消費RCUがどのように変わるかを実測しました。台数と期間を変えながら検証した結果です。]]></summary>
+        <content type="html"><![CDATA[DynamoDB に溜めた1000台分のデバイスデータをGrafanaで表示する際、応答時間と消費RCUがどのように変わるかを実測しました。台数と期間を変えながら検証した結果です。]]></content>
+        <author>
+            <name>SIN@製造BT部</name>
+        </author>
+        <published>2027-01-01T15:39:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代に、なぜ登壇するのか。1年で18回登壇して感じたこと | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/hasuto-why-i-give-talks-in-ai-era/</id>
+        <link href="https://dev.classmethod.jp/articles/hasuto-why-i-give-talks-in-ai-era/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798705415/eyecatch/nipcojpgg2himi4p8xro.jpg" type="image/jpg"/>
+        <updated>2027-01-01T14:42:15.000Z</updated>
+        <summary type="html"><![CDATA[2026年2月の社外初登壇では、まさかりが怖くて仕方ありませんでした。それでも、気づけば1年で18回登壇していました。その中で学んだことや登壇するメリット、続けられる原動力、若手が登壇できる場「LT道場」への思いを書きました。]]></summary>
+        <content type="html"><![CDATA[2026年2月の社外初登壇では、まさかりが怖くて仕方ありませんでした。それでも、気づけば1年で18回登壇していました。その中で学んだことや登壇するメリット、続けられる原動力、若手が登壇できる場「LT道場」への思いを書きました。]]></content>
+        <author>
+            <name>佐々木蓮斗 / sasaki hasuto</name>
+        </author>
+        <published>2027-01-01T14:42:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RIZINを見ながら動画生成AI「BACH」で72秒の短編アニメを作ってみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/</id>
+        <link href="https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798769133/eyecatch/uudjvyvoeq5opspfju2k.jpg" type="image/jpg"/>
+        <updated>2027-01-01T13:16:27.000Z</updated>
+        <summary type="html"><![CDATA[動画を一度も作ったことがない私が、年末にRIZINを見ながら、動画生成AI「BACH」で72秒の短編アニメを作りました。絵コンテから1場面ずつの生成、つなぎの手直し、Montageでの一括生成との比較まで、かかった時間と費用、実際の指示文も含めて紹介します。]]></summary>
+        <content type="html"><![CDATA[動画を一度も作ったことがない私が、年末にRIZINを見ながら、動画生成AI「BACH」で72秒の短編アニメを作りました。絵コンテから1場面ずつの生成、つなぎの手直し、Montageでの一括生成との比較まで、かかった時間と費用、実際の指示文も含めて紹介します。]]></content>
+        <author>
+            <name>タケダノ</name>
+        </author>
+        <published>2027-01-01T13:16:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FastAPI 標準の OpenTelemetry サポートを使って CloudWatch にトレースを送ってみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/fastapi-opentelemetry-cloudwatch/</id>
+        <link href="https://dev.classmethod.jp/articles/fastapi-opentelemetry-cloudwatch/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790873659/eyecatch/fxhfgdtgmoc2xykzvn2j.png" type="image/png"/>
+        <updated>2027-01-01T12:57:39.000Z</updated>
+        <summary type="html"><![CDATA[FastAPI 0.142.0 で標準サポートされた OpenTelemetry を使い、トレースを Amazon CloudWatch に送って確認してみました。`Depends` の処理時間など、API のボトルネックが可視化できます。]]></summary>
+        <content type="html"><![CDATA[FastAPI 0.142.0 で標準サポートされた OpenTelemetry を使い、トレースを Amazon CloudWatch に送って確認してみました。`Depends` の処理時間など、API のボトルネックが可視化できます。]]></content>
+        <author>
+            <name>yoshii-hiroki</name>
+        </author>
+        <published>2027-01-01T12:57:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[目次をブラウザで後から描いていたら、本文が下へずれた。見出しの抽出をサーバーへ移す | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/testcode01/articles/ebda9816d1a1c6</id>
+        <link href="https://zenn.dev/testcode01/articles/ebda9816d1a1c6"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--8AZtBYtG--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259B%25AE%25E6%25AC%25A1%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A7%25E5%25BE%258C%25E3%2581%258B%25E3%2582%2589%25E6%258F%258F%25E3%2581%2584%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%25AC%25E6%2596%2587%25E3%2581%258C%25E4%25B8%258B%25E3%2581%25B8%25E3%2581%259A%25E3%2582%258C%25E3%2581%259F%25E3%2580%2582%25E8%25A6%258B%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25AE%25E6%258A%25BD%25E5%2587%25BA%25E3%2582%2592%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25B8%25E7%25A7%25BB%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tkg%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg1MDMzODllYzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T10:24:33.000Z</updated>
+        <summary type="html"><![CDATA[個人で開発・運営しているサービスで、長いノートのページに目次を付けています。本文から見出しを拾って、リンクの一覧にしたものです。 この目次を、ブラウザの JavaScript で後から描いていました。そのため、ページを開くと本文が先に出て、少し遅れて目次が差し込まれ、下にあるものがずれていました。 直し方は、見出しを拾う処理をサーバーへ移し、目次を初めから HTML に入れておくことです。考え方は]]></summary>
+        <content type="html"><![CDATA[個人で開発・運営しているサービスで、長いノートのページに目次を付けています。本文から見出しを拾って、リンクの一覧にしたものです。 この目次を、ブラウザの JavaScript で後から描いていました。そのため、ページを開くと本文が先に出て、少し遅れて目次が差し込まれ、下にあるものがずれていました。 直し方は、見出しを拾う処理をサーバーへ移し、目次を初めから HTML に入れておくことです。考え方は単純ですが、id の扱いや React 19 の動きなど、気を付ける所がいくつかありました。 想定している読者は、Next.js の App Router で、HTML の文字列として持っている...]]></content>
+        <author>
+            <name>tkg</name>
+        </author>
+        <published>2027-01-01T10:24:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[React] 01. Reactを使う理由 — 宣言的UIと仮想DOM | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/dungsilpapa/articles/0670ae135099f5</id>
+        <link href="https://zenn.dev/dungsilpapa/articles/0670ae135099f5"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--_2Sg62_C--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%255BReact%255D%252001.%2520React%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%2586%25E7%2590%2586%25E7%2594%25B1%2520%25E2%2580%2594%2520%25E5%25AE%25A3%25E8%25A8%2580%25E7%259A%2584UI%25E3%2581%25A8%25E4%25BB%25AE%25E6%2583%25B3DOM%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2589%25E3%2582%25A5%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25AB%25E3%2583%2591%25E3%2583%2591%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmOGE1NTEwZTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T10:22:23.000Z</updated>
+        <summary type="html"><![CDATA[DOM を直接操作する命令的 UI の本当のコストは速度ではなく 更新漏れ。画面のどの部分がどの状態に依存しているかを、人間がすべて覚えておかなければならない。 React の宣言的 UI は UI = f(state)。状態を変えれば React がコンポーネントを呼び直し、変わった部分だけを DOM に反映する。 仮想 DOM がもたらすのは速度そのものではなく、更新を人間が管理しなくてよくな]]></summary>
+        <content type="html"><![CDATA[DOM を直接操作する命令的 UI の本当のコストは速度ではなく 更新漏れ。画面のどの部分がどの状態に依存しているかを、人間がすべて覚えておかなければならない。 React の宣言的 UI は UI = f(state)。状態を変えれば React がコンポーネントを呼び直し、変わった部分だけを DOM に反映する。 仮想 DOM がもたらすのは速度そのものではなく、更新を人間が管理しなくてよくなること。レンダー（メモリ上でツリー計算）とコミット（差分だけ DOM 反映）が分かれている。 カウンターをバニラ JavaScript で書くと、こうなります。 表示がもう1つ増えれば、その行を...]]></content>
+        <author>
+            <name>ドゥンシルパパ</name>
+        </author>
+        <published>2027-01-01T10:22:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[身に覚えのないS3の料金増加の原因はDatabricks Free Editionに残した1分ごとの更新だった話 | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/</id>
+        <link href="https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790869710/eyecatch/hi1gtfwh62jd1b8aibbd.png" type="image/png"/>
+        <updated>2027-01-01T09:08:08.000Z</updated>
+        <summary type="html"><![CDATA[検証用AWSアカウントのS3料金が急増した原因を調査しました。放置していたDatabricksのストリーミングテーブルが1分ごとに更新され、リージョン間でのアクセスが増加していたことが判明。原因の調べ方と、なぜ12月だけ料金が跳ね上がったのかをまとめます。]]></summary>
+        <content type="html"><![CDATA[検証用AWSアカウントのS3料金が急増した原因を調査しました。放置していたDatabricksのストリーミングテーブルが1分ごとに更新され、リージョン間でのアクセスが増加していたことが判明。原因の調べ方と、なぜ12月だけ料金が跳ね上がったのかをまとめます。]]></content>
+        <author>
+            <name>さがら</name>
+        </author>
+        <published>2027-01-01T09:08:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScriptで日付が1日ずれる理由と、Temporal.PlainDateの使い方 | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/hiro_ghap1/articles/js-temporal-plain-date-guide</id>
+        <link href="https://zenn.dev/hiro_ghap1/articles/js-temporal-plain-date-guide"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--fYQO79q---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:JavaScript%25E3%2581%25A7%25E6%2597%25A5%25E4%25BB%2598%25E3%2581%258C1%25E6%2597%25A5%25E3%2581%259A%25E3%2582%258C%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A8%25E3%2580%2581Temporal.PlainDate%25E3%2581%25AE%25E4%25BD%25BF%25E3%2581%2584%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HASEGAWA%2520Yoshihiro%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRhYTliZjU3ZGUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T09:03:21.000Z</updated>
+        <summary type="html"><![CDATA[new Date('2027-01-01') をロサンゼルスの時刻で表示すると、2026年12月31日になります。Date は特定の瞬間を表すのに対し、Temporal.PlainDate は時刻を持たない日付を表します。 この記事では、日付がずれる理由と、日付だけを扱うコードへの書き換え方を紹介します。 デモは JavaScript Temporal Guide でご確認ください。Date と ]]></summary>
+        <content type="html"><![CDATA[new Date('2027-01-01') をロサンゼルスの時刻で表示すると、2026年12月31日になります。Date は特定の瞬間を表すのに対し、Temporal.PlainDate は時刻を持たない日付を表します。 この記事では、日付がずれる理由と、日付だけを扱うコードへの書き換え方を紹介します。 デモは JavaScript Temporal Guide でご確認ください。Date と Temporal.PlainDate に同じ 2027-01-01 を渡し、表示するタイムゾーンを東京、UTC、ロサンゼルスから選んで比べられます。 Temporal に未対応のブラウザーでは、...]]></content>
+        <author>
+            <name>HASEGAWA Yoshihiro</name>
+        </author>
+        <published>2027-01-01T09:03:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/fastapi-official-mcp-server/</id>
+        <link href="https://dev.classmethod.jp/articles/fastapi-official-mcp-server/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790873659/eyecatch/fxhfgdtgmoc2xykzvn2j.png" type="image/png"/>
+        <updated>2027-01-01T07:27:21.000Z</updated>
+        <summary type="html"><![CDATA[FastAPI 0.169.0で公式サポートされたMCPサーバー機能を使って、既存APIをそのままAIエージェントから活用できるようにしてみました。数行のコード追加でMCP対応が実現します。]]></summary>
+        <content type="html"><![CDATA[FastAPI 0.169.0で公式サポートされたMCPサーバー機能を使って、既存APIをそのままAIエージェントから活用できるようにしてみました。数行のコード追加でMCP対応が実現します。]]></content>
+        <author>
+            <name>yoshii-hiroki</name>
+        </author>
+        <published>2027-01-01T07:27:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[新機能]Databricks の Genie Agents で subagent を使って質問を複数の Agent に振り分けてみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/databricks-genie-agents-subagent-routing/</id>
+        <link href="https://dev.classmethod.jp/articles/databricks-genie-agents-subagent-routing/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790874824/eyecatch/np0svtaynrfwvg3f58je.png" type="image/png"/>
+        <updated>2027-01-01T05:36:12.000Z</updated>
+        <summary type="html"><![CDATA[Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。複数の Agent を束ねて質問を自動振り分けする仕組みや、権限や階層の扱い、Guidance による挙動の調整などを、実際に試した結果をまとめています。]]></summary>
+        <content type="html"><![CDATA[Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。複数の Agent を束ねて質問を自動振り分けする仕組みや、権限や階層の扱い、Guidance による挙動の調整などを、実際に試した結果をまとめています。]]></content>
+        <author>
+            <name>かわばた</name>
+        </author>
+        <published>2027-01-01T05:36:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クラスメソッド製造ビジネステクノロジー部にジョインして半年が経ったので振り返ってみる | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/reona-half-year-at-classmethod/</id>
+        <link href="https://dev.classmethod.jp/articles/reona-half-year-at-classmethod/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790872881/eyecatch/twaexzidqoqjgii0hdlf.png" type="image/png"/>
+        <updated>2027-01-01T04:33:47.000Z</updated>
+        <summary type="html"><![CDATA[クラスメソッド入社から半年間の経験を振り返り、お客様と直接仕事をする大変さとやりがい、ブログ執筆や登壇などの情報発信、そしてこれまで経験してこなかった新しい技術への挑戦など、選考で聞いた質問をベースにまとめました。]]></summary>
+        <content type="html"><![CDATA[クラスメソッド入社から半年間の経験を振り返り、お客様と直接仕事をする大変さとやりがい、ブログ執筆や登壇などの情報発信、そしてこれまで経験してこなかった新しい技術への挑戦など、選考で聞いた質問をベースにまとめました。]]></content>
+        <author>
+            <name>嶋田怜央成 / Reona Shimada</name>
+        </author>
+        <published>2027-01-01T04:33:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クラスメソッド データアナリティクス通信(AWSデータ分析編) – 2027年1月号 #AWSreInvent | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/cm-news-analytics-202701/</id>
+        <link href="https://dev.classmethod.jp/articles/cm-news-analytics-202701/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1791013846/eyecatch/lc9fsogpjefbwbqsu4zg.webp" type="image/webp"/>
+        <updated>2027-01-01T03:42:06.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月のAWSデータ分析アップデートを紹介します。Amazon AthenaはDuckDBベースの新エンジン（プレビュー）で最大2倍高速、最大50%低コストに。Redshift Serverlessは設定なしで約2秒でSQLを開始でき、データの意味をAIエージェントに伝えるAWS Contextも一般提供されました。]]></summary>
+        <content type="html"><![CDATA[2026年12月のAWSデータ分析アップデートを紹介します。Amazon AthenaはDuckDBベースの新エンジン（プレビュー）で最大2倍高速、最大50%低コストに。Redshift Serverlessは設定なしで約2秒でSQLを開始でき、データの意味をAIエージェントに伝えるAWS Contextも一般提供されました。]]></content>
+        <author>
+            <name>石川覚</name>
+        </author>
+        <published>2027-01-01T03:42:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仕込んだ4つのコスト異常の原因を、Ops Agent for FinOps は当てられるか確かめてみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/202701-mitsuguchi-ops-agent-for-finops-kensho-02/</id>
+        <link href="https://dev.classmethod.jp/articles/202701-mitsuguchi-ops-agent-for-finops-kensho-02/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798773444/eyecatch/wzuzss0v8mt2iw6mc57o.png" type="image/png"/>
+        <updated>2027-01-01T03:21:02.000Z</updated>
+        <summary type="html"><![CDATA[コスト異常の原因を AWS Ops Agent for FinOps に自動調査させた結果をご紹介します。4種類の異常を仕込んで、エージェントが正しく特定できるか、金額は正確か、運用に載せるときの注意点は何かを検証してみました。]]></summary>
+        <content type="html"><![CDATA[コスト異常の原因を AWS Ops Agent for FinOps に自動調査させた結果をご紹介します。4種類の異常を仕込んで、エージェントが正しく特定できるか、金額は正確か、運用に載せるときの注意点は何かを検証してみました。]]></content>
+        <author>
+            <name>三ツ口寛太（Kanta Mitsuguchi）</name>
+        </author>
+        <published>2027-01-01T03:21:02.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コスト異常を4種類わざと仕込んで、Cost Anomaly Detection が検知できるか確かめてみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/202701-mitsuguchi-ops-agent-for-finops-kensho-01/</id>
+        <link href="https://dev.classmethod.jp/articles/202701-mitsuguchi-ops-agent-for-finops-kensho-01/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798772861/eyecatch/g6n7gvywsw6u3bcyyu92.png" type="image/png"/>
+        <updated>2027-01-01T03:15:15.000Z</updated>
+        <summary type="html"><![CDATA[コスト異常を4種類わざと仕込んで、Cost Anomaly Detection が検知できるか実際に試してみました。検知されたもの、されなかったもの、検知までのタイミングなど、検証結果をまとめています。]]></summary>
+        <content type="html"><![CDATA[コスト異常を4種類わざと仕込んで、Cost Anomaly Detection が検知できるか実際に試してみました。検知されたもの、されなかったもの、検知までのタイミングなど、検証結果をまとめています。]]></content>
+        <author>
+            <name>三ツ口寛太（Kanta Mitsuguchi）</name>
+        </author>
+        <published>2027-01-01T03:15:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research | Latent Space]]></title>
+        <id>https://latent.space/p/ainews-grok-5/</id>
+        <link href="https://latent.space/p/ainews-grok-5/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png" type="image/png"/>
+        <updated>2027-01-01T02:03:22.000Z</updated>
+        <summary type="html"><![CDATA[December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?]]></summary>
+        <content type="html"><![CDATA[December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?]]></content>
+        <author>
+            <name>swyx .ai</name>
+        </author>
+        <category label="ainews: weekday roundups"/>
+        <published>2027-01-01T02:03:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Ben Collins | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2027/Jan/1/ben-collins/</id>
+        <link href="https://simonwillison.net/2027/Jan/1/ben-collins/"/>
+        <updated>2027-01-01T01:39:12.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&gt;&lt;p&gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV sho]]></summary>
+        <content type="html"><![CDATA[ &lt;blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&gt;&lt;p&gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. &lt;/p&gt;&lt;p&gt;A lot of people assume people making stuff are constantly getting drowned in compliments. It's actuall]]></content>
+        <published>2027-01-01T01:39:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[社内PCのexe導入禁止を突破する「外部送信ゼロ・RTF対応ブラウザ文書エディタ」の設計パターン | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/pocke123/articles/browser-rtf-editor-zero-upload-architecture</id>
+        <link href="https://zenn.dev/pocke123/articles/browser-rtf-editor-zero-upload-architecture"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Bf6Ll8yP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A4%25BE%25E5%2586%2585PC%25E3%2581%25AEexe%25E5%25B0%258E%25E5%2585%25A5%25E7%25A6%2581%25E6%25AD%25A2%25E3%2582%2592%25E7%25AA%2581%25E7%25A0%25B4%25E3%2581%2599%25E3%2582%258B%25E3%2580%258C%25E5%25A4%2596%25E9%2583%25A8%25E9%2580%2581%25E4%25BF%25A1%25E3%2582%25BC%25E3%2583%25AD%25E3%2583%25BBRTF%25E5%25AF%25BE%25E5%25BF%259C%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E6%2596%2587%25E6%259B%25B8%25E3%2582%25A8%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25BF%25E3%2580%258D%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2586%25E3%2581%2597%25E3%2582%258D%25E3%2581%25BD%25E3%2581%25A3%25E3%2581%2591%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzZtd21YSHBCZm1pMFdYcm5OckdHMkNmcnNvb3c3WkQ3cEpkWFdoN0wzT1kyX1ZBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T01:26:10.000Z</updated>
+        <summary type="html"><![CDATA[Windows 11（24H2）で標準アプリのワードパッド（WordPad）が廃止された結果、現場のバックオフィスや情シス周辺では「過去の .rtf ファイルが開けない」「ちょっとした社内掲示を太字・中央揃えでA4印刷したいだけなのに、社用PCへフリーソフトを入れられない」という小さな詰まりが増えています。 一方で、既存の無料オンライン変換サイトの大半は ファイルを外部サーバーへアップロードする構]]></summary>
+        <content type="html"><![CDATA[Windows 11（24H2）で標準アプリのワードパッド（WordPad）が廃止された結果、現場のバックオフィスや情シス周辺では「過去の .rtf ファイルが開けない」「ちょっとした社内掲示を太字・中央揃えでA4印刷したいだけなのに、社用PCへフリーソフトを入れられない」という小さな詰まりが増えています。 一方で、既存の無料オンライン変換サイトの大半は ファイルを外部サーバーへアップロードする構成 のため、社名や個人名が含まれる社内文書には使えません。 本記事では、外部ライブラリゼロ・サーバー通信ゼロで .rtf 読込/保存と横書き・縦書きA4印刷（PDF化）を完結させるフロントエンド...]]></content>
+        <author>
+            <name>うしろぽっけ</name>
+        </author>
+        <published>2027-01-01T01:26:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[React のコンカレントレンダリングを歴史から理解する | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/oosuke3/articles/react-concurrent-rendering-history</id>
+        <link href="https://zenn.dev/oosuke3/articles/react-concurrent-rendering-history"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--517de04l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:React%2520%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E6%25AD%25B4%25E5%258F%25B2%25E3%2581%258B%25E3%2582%2589%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:oosuke%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y0ZGU2MWVmZDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2027-01-01T01:08:01.000Z</updated>
+        <summary type="html"><![CDATA[React の startTransition や useDeferredValue について調べていくと、「コンカレントレンダリング」という言葉に出会います。ところが、この言葉で検索すると、いまの React には存在しない「Concurrent Mode」の解説も一緒に出てきます。どこまでが昔の話で、どこからが現在の話なのか、区別がつきにくいのです。 そこで、この仕組みがどのように生まれ、いま]]></summary>
+        <content type="html"><![CDATA[React の startTransition や useDeferredValue について調べていくと、「コンカレントレンダリング」という言葉に出会います。ところが、この言葉で検索すると、いまの React には存在しない「Concurrent Mode」の解説も一緒に出てきます。どこまでが昔の話で、どこからが現在の話なのか、区別がつきにくいのです。 そこで、この仕組みがどのように生まれ、いまの形になったのかを、2016年の構想までさかのぼって調べました。この記事はそのまとめです。 先に、大まかな流れをまとめます。 2016〜2017年に、描画を途中で止められるように React の...]]></content>
+        <author>
+            <name>ooosuke</name>
+        </author>
+        <published>2027-01-01T01:08:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[アップデート] Amazon RDS のブルー/グリーンデプロイメントでグリーン環境を別の AWS KMS キーで暗号化できるようになりました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/</id>
+        <link href="https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/ct0aopd36mqt/wp-thumbnail-2c57fccc8e2c16d5a63f28901f8904ac/7718b1b99dd3a06f49e762d814b6c3c6/amazon-rds" type="image//ct0aopd36mqt/wp-thumbnail-2c57fccc8e2c16d5a63f28901f8904ac/7718b1b99dd3a06f49e762d814b6c3c6/amazon-rds"/>
+        <updated>2027-01-01T00:56:13.000Z</updated>
+        <summary type="html"><![CDATA[あけまして、おめでとう]]></summary>
+        <content type="html"><![CDATA[あけまして、おめでとう]]></content>
+        <author>
+            <name>いわさ</name>
+        </author>
+        <published>2027-01-01T00:56:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せる？Workload Identity Federationで検証してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/</id>
+        <link href="https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790874959/eyecatch/ka9xwy5wvmdbaykvguvl.png" type="image/png"/>
+        <updated>2027-01-01T00:30:22.000Z</updated>
+        <summary type="html"><![CDATA[Workload Identity Federation（WIF）を使い、APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せるかを検証しました。条件に合わないブランチから実行した場合と、APIキーの環境変数が残っている場合の動作も確認したので紹介します。]]></summary>
+        <content type="html"><![CDATA[Workload Identity Federation（WIF）を使い、APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せるかを検証しました。条件に合わないブランチから実行した場合と、APIキーの環境変数が残っている場合の動作も確認したので紹介します。]]></content>
+        <author>
+            <name>斉藤 武蔵 / Musashi Saito</name>
+        </author>
+        <published>2027-01-01T00:30:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[unkernel | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/31/unkernel/</id>
+        <link href="https://simonwillison.net/2026/Dec/31/unkernel/"/>
+        <updated>2026-12-31T23:47:39.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/pithings/unkernel"&gt;unkernel&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &lt;a href="https:]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/pithings/unkernel"&gt;unkernel&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &lt;a href="https://github.com/pi0"&gt;Pooya Parsa&lt;/a&gt;, who has serious open source credentials as maintainer/creator of &lt;a href="https://nitro.build/"&gt;Nitro&lt;/a&gt;, &lt;a href="https://h3.dev/"&gt;H3&lt;/a&gt;, and &lt;a href="https://github.com/unjs"&gt;UnJS&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;I've previously experimented with &lt;a href=""&gt;v86&lt;/a&gt; for running Linux]]></content>
+        <published>2026-12-31T23:47:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Grok 5 and River-1-Base | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</id>
+        <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/grok-5-pelican.webp" type="image/webp"/>
+        <updated>2026-12-31T23:33:36.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;It's the last day of 2026 and two separate labs are rushing out one last model.&lt;/p&gt;&lt;p&gt;SpaceX Super Intelligence (they embraced the &lt;a href="https://simonwillison.net/2026/Nov/2/census-bureau-super]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;It's the last day of 2026 and two separate labs are rushing out one last model.&lt;/p&gt;&lt;p&gt;SpaceX Super Intelligence (they embraced the &lt;a href="https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"&gt;"SI" embarrassment&lt;/a&gt; by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service &lt;a href="https://spacexsi.com/legal/terms-of-service/previous-2026-10-12"&gt;on October 12th&lt;/a&gt;) just &lt;a href="https://spacexsi.com/news/grok-5"&gt;announced Grok 5&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;]]></content>
+        <published>2026-12-31T23:33:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Grafana] Ductus で、DynamoDB の電力データを日別・月別に集計してみました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-daily-monthly-energy-timezone/</id>
+        <link href="https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-daily-monthly-energy-timezone/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1794694548/eyecatch/voyfgrlmjjwcswviu8xi.png" type="image/png"/>
+        <updated>2026-12-31T22:38:11.000Z</updated>
+        <summary type="html"><![CDATA[Ductusで、DynamoDB に記録した電力量データを、日本時間の日付で日別・月別に集計し、Grafana で可視化する方法です。タイムゾーン指定の重要性や、実装時の注意点を、ダミーデータを使った検証結果とともにまとめました。]]></summary>
+        <content type="html"><![CDATA[Ductusで、DynamoDB に記録した電力量データを、日本時間の日付で日別・月別に集計し、Grafana で可視化する方法です。タイムゾーン指定の重要性や、実装時の注意点を、ダミーデータを使った検証結果とともにまとめました。]]></content>
+        <author>
+            <name>SIN@製造BT部</name>
+        </author>
+        <published>2026-12-31T22:38:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenCode デスクトップ版で AI エージェントが内蔵ブラウザーを操作できるようになったので試してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/opencode-desktop-browser/</id>
+        <link href="https://dev.classmethod.jp/articles/opencode-desktop-browser/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798291820/eyecatch/ibngxxfu2pqn38ws9g3r.png" type="image/png"/>
+        <updated>2026-12-31T22:00:26.000Z</updated>
+        <summary type="html"><![CDATA[OpenCode デスクトップ版の内蔵ブラウザーを AI エージェントに操作させてみました。]]></summary>
+        <content type="html"><![CDATA[OpenCode デスクトップ版の内蔵ブラウザーを AI エージェントに操作させてみました。]]></content>
+        <author>
+            <name>大村 保貴</name>
+        </author>
+        <published>2026-12-31T22:00:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review) | Latent Space]]></title>
+        <id>https://latent.space/p/2026-recap/</id>
+        <link href="https://latent.space/p/2026-recap/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/2026-recap/66875614bbaaf59086a6e35cc5a4779066a143521ddf3ffecb978303c49331b2.png" type="image/png"/>
+        <updated>2026-12-31T21:37:40.000Z</updated>
+        <summary type="html"><![CDATA[I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely ]]></summary>
+        <content type="html"><![CDATA[I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (]]></content>
+        <author>
+            <name>Latent.Space</name>
+        </author>
+        <published>2026-12-31T21:37:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PynamoDBのpytestをAWS Emulatorで流してmoto・ExtendDB・本物のDynamoDBと比べてみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/aws-emulator-pynamodb-pytest/</id>
+        <link href="https://dev.classmethod.jp/articles/aws-emulator-pynamodb-pytest/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790869637/eyecatch/al8si2nrv9fl1dauekoz.png" type="image/png"/>
+        <updated>2026-12-31T16:00:20.000Z</updated>
+        <summary type="html"><![CDATA[AWS Emulatorを使ってDynamoDBのローカルテストを本物と比較しました。43件のpytestがすべて通り、さらに差が出そうな32の操作を4つのバックエンド（moto、ExtendDB、AWS Emulator、本物のDynamoDB）で流した結果を紹介します。]]></summary>
+        <content type="html"><![CDATA[AWS Emulatorを使ってDynamoDBのローカルテストを本物と比較しました。43件のpytestがすべて通り、さらに差が出そうな32の操作を4つのバックエンド（moto、ExtendDB、AWS Emulator、本物のDynamoDB）で流した結果を紹介します。]]></content>
+        <author>
+            <name>kobayashi.m</name>
+        </author>
+        <published>2026-12-31T16:00:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PDF の表を NDLOCR-Lite できれいに取り出せるか試してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/ndlocr-lite-pdf-table/</id>
+        <link href="https://dev.classmethod.jp/articles/ndlocr-lite-pdf-table/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798637435/eyecatch/erdysyxpw28l6qm78icx.png" type="image/png"/>
+        <updated>2026-12-31T15:30:09.000Z</updated>
+        <summary type="html"><![CDATA[論文の PDF によくある表を Markdown にしたくて、国立国会図書館の OCR「NDLOCR-Lite」できれいに取り出せるか試してみました。]]></summary>
+        <content type="html"><![CDATA[論文の PDF によくある表を Markdown にしたくて、国立国会図書館の OCR「NDLOCR-Lite」できれいに取り出せるか試してみました。]]></content>
+        <author>
+            <name>大村 保貴</name>
+        </author>
+        <published>2026-12-31T15:30:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3 Approaches to AI Inbox Optimization | Practical Ecommerce]]></title>
+        <id>https://www.practicalecommerce.com/?p=1569751</id>
+        <link href="https://www.practicalecommerce.com/3-approaches-to-ai-inbox-optimization"/>
+        <link rel="enclosure" href="https://www.practicalecommerce.com/wp-content/uploads/2026/12/3-Approaches-to-AI-Inbox-Optimization.jpg" type="image/jpg"/>
+        <updated>2026-12-31T12:10:57.000Z</updated>
+        <summary type="html"><![CDATA[How does a recipient's AI assistant find, interpret, and act on promotional emails?The post 3 Approaches to AI Inbox Optimization appeared first on Practical Ecommerce.]]></summary>
+        <content type="html"><![CDATA[How does a recipient's AI assistant find, interpret, and act on promotional emails?The post 3 Approaches to AI Inbox Optimization appeared first on Practical Ecommerce.]]></content>
+        <author>
+            <name>Armando Roggio</name>
+        </author>
+        <category label="Email &amp; Text Marketing"/>
+        <published>2026-12-31T12:10:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The State of LLMs 2026: What Changed, What Worked, and What’s Next | Ahead of AI]]></title>
+        <id>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</id>
+        <link href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!LuOy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png" type="image/png"/>
+        <updated>2026-12-31T12:06:14.000Z</updated>
+        <summary type="html"><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></summary>
+        <content type="html"><![CDATA[A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027]]></content>
+        <author>
+            <name>Sebastian Raschka, PhD</name>
+        </author>
+        <published>2026-12-31T12:06:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[スクフェス札幌2026 スポンサーセッションに登壇しました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/scrumfestsapporo-2026-sakag/</id>
+        <link href="https://dev.classmethod.jp/articles/scrumfestsapporo-2026-sakag/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1798711116/eyecatch/xushdhla4khskxw2eyov.jpg" type="image/jpg"/>
+        <updated>2026-12-31T10:27:15.000Z</updated>
+        <summary type="html"><![CDATA[スクラムマスター経験者が、AIとの2人体制で短期開発プロジェクトに挑戦。アジャイル開発の理論と実践のギャップ、そして一人チームだからこそ見えた課題と気づきについて、2026年のスポンサーセッションでの発表内容をお伝えします。]]></summary>
+        <content type="html"><![CDATA[スクラムマスター経験者が、AIとの2人体制で短期開発プロジェクトに挑戦。アジャイル開発の理論と実践のギャップ、そして一人チームだからこそ見えた課題と気づきについて、2026年のスポンサーセッションでの発表内容をお伝えします。]]></content>
+        <author>
+            <name>さかじ</name>
+        </author>
+        <published>2026-12-31T10:27:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/claude-code-cloud-azure-devops/</id>
+        <link href="https://dev.classmethod.jp/articles/claude-code-cloud-azure-devops/"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/ct0aopd36mqt/wp-thumbnail-205ca8671cb5a8f183a1486b9026d831/8ae3e4eaa084c4f66b9c875b44403291/azure-Azure" type="image//ct0aopd36mqt/wp-thumbnail-205ca8671cb5a8f183a1486b9026d831/8ae3e4eaa084c4f66b9c875b44403291/azure-Azure"/>
+        <updated>2026-12-31T10:19:46.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code のクラウド環境が標準で clone できるのは、GitHub のリポジトリだけです。Azure DevOps の PAT をネットワークシークレットに登録し、自動 clone から push、PR の作成とコメント対応、作業項目の更新まで Claude に任せる手順をまとめました。]]></summary>
+        <content type="html"><![CDATA[Claude Code のクラウド環境が標準で clone できるのは、GitHub のリポジトリだけです。Azure DevOps の PAT をネットワークシークレットに登録し、自動 clone から push、PR の作成とコメント対応、作業項目の更新まで Claude に任せる手順をまとめました。]]></content>
+        <author>
+            <name>けーま (川田 圭真)</name>
+        </author>
+        <published>2026-12-31T10:19:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/k3s-remote-mcp-server-oauth-openiddict/</id>
+        <link href="https://dev.classmethod.jp/articles/k3s-remote-mcp-server-oauth-openiddict/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790874749/eyecatch/ilsougcdg0yqidwg9qcs.png" type="image/png"/>
+        <updated>2026-12-31T10:17:26.000Z</updated>
+        <summary type="html"><![CDATA[自宅サーバーで運用している家計簿アプリをスマホやWebのClaudeから操作できるようにしました。MCPサーバーをHTTP化してOpenIddictでOAuthに対応させ、スマホのレシート撮影から大量データ登録まで試した手順とハマったところを紹介します。]]></summary>
+        <content type="html"><![CDATA[自宅サーバーで運用している家計簿アプリをスマホやWebのClaudeから操作できるようにしました。MCPサーバーをHTTP化してOpenIddictでOAuthに対応させ、スマホのレシート撮影から大量データ登録まで試した手順とハマったところを紹介します。]]></content>
+        <author>
+            <name>uchiganeku.takayo</name>
+        </author>
+        <published>2026-12-31T10:17:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS Media Servicesの2026年を振り返ってみる | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/what-was-new-for-aws-media-services-in-2026/</id>
+        <link href="https://dev.classmethod.jp/articles/what-was-new-for-aws-media-services-in-2026/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790870992/eyecatch/xpiwczlpp2ghdxiqkg2t.png" type="image/png"/>
+        <updated>2026-12-31T10:11:12.000Z</updated>
+        <summary type="html"><![CDATA[2026年のAWS Media Sevices（Content Distributionカテゴリ）に関連するアップデート情報をまとめてみました。独自集計によるとWhat's New at AWSへのポストで31個のアップデートがありました。]]></summary>
+        <content type="html"><![CDATA[2026年のAWS Media Sevices（Content Distributionカテゴリ）に関連するアップデート情報をまとめてみました。独自集計によるとWhat's New at AWSへのポストで31個のアップデートがありました。]]></content>
+        <author>
+            <name>清水俊也</name>
+        </author>
+        <published>2026-12-31T10:11:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[100 語ほどの社内用語を AI エージェントに渡すなら、AWS Context と対応表のどちらがよいか比べてみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/reona-aws-context-glossary-lookup/</id>
+        <link href="https://dev.classmethod.jp/articles/reona-aws-context-glossary-lookup/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790875157/eyecatch/zettwdjcftbeaqfmbezn.png" type="image/png"/>
+        <updated>2026-12-31T09:18:19.000Z</updated>
+        <summary type="html"><![CDATA[データベースが 1 つで用語の一覧がもうある場合に、社内用語を AI エージェントに渡す方法を、AWS Context と対応表などで比べました。架空の教室のデータと 115 語を使い、30 問の正答数、費用、時間を測っています。]]></summary>
+        <content type="html"><![CDATA[データベースが 1 つで用語の一覧がもうある場合に、社内用語を AI エージェントに渡す方法を、AWS Context と対応表などで比べました。架空の教室のデータと 115 語を使い、30 問の正答数、費用、時間を測っています。]]></content>
+        <author>
+            <name>嶋田怜央成 / Reona Shimada</name>
+        </author>
+        <published>2026-12-31T09:18:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS OrganizationsのAWSサービスとの連携状況を確認してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/aws-organizations-trusted-access-check/</id>
+        <link href="https://dev.classmethod.jp/articles/aws-organizations-trusted-access-check/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790870712/eyecatch/bnx5hqr82yk14lwcnqsf.png" type="image/png"/>
+        <updated>2026-12-31T09:11:30.000Z</updated>
+        <summary type="html"><![CDATA[AWS OrganizationsとAWSサービスを連携させる際は「信頼されたアクセス」を有効化します。AWSサービスごとの「信頼されたアクセス」の有効化状況をAWSマネジメントコンソールとAWS CLIの両方で一括で確認する方法をご紹介します。]]></summary>
+        <content type="html"><![CDATA[AWS OrganizationsとAWSサービスを連携させる際は「信頼されたアクセス」を有効化します。AWSサービスごとの「信頼されたアクセス」の有効化状況をAWSマネジメントコンソールとAWS CLIの両方で一括で確認する方法をご紹介します。]]></content>
+        <author>
+            <name>千葉 幸宏（チバユキ）</name>
+        </author>
+        <published>2026-12-31T09:11:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GuardDuty が検出した EC2 の検出結果を、Amazon Detective で調査してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/myan-aws-detective-ec2-20261231/</id>
+        <link href="https://dev.classmethod.jp/articles/myan-aws-detective-ec2-20261231/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790871124/eyecatch/fgbnbvjelt0h6dyi2toz.png" type="image/png"/>
+        <updated>2026-12-31T09:11:07.000Z</updated>
+        <summary type="html"><![CDATA[今回は、GuardDuty Tester で擬似的に発生させた EC2 の検出結果を、Amazon Detective を使ってトリアージからスコープの特定まで調査してみたので、その過程を紹介します。真陽性の判定から攻撃元の特定、関連アクティビティの確認まで、Detective の調査機能を実際に活用してみました。]]></summary>
+        <content type="html"><![CDATA[今回は、GuardDuty Tester で擬似的に発生させた EC2 の検出結果を、Amazon Detective を使ってトリアージからスコープの特定まで調査してみたので、その過程を紹介します。真陽性の判定から攻撃元の特定、関連アクティビティの確認まで、Detective の調査機能を実際に活用してみました。]]></content>
+        <author>
+            <name>みゃん</name>
+        </author>
+        <published>2026-12-31T09:11:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Year, New Horizons (January 2027 Wallpapers Edition) | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+        <id>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</id>
+        <link href="https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/"/>
+        <link rel="enclosure" href="https://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png" type="image/png"/>
+        <updated>2026-12-31T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you co]]></summary>
+        <content type="html"><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.]]></content>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+        <published>2026-12-31T09:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[増えたStrandsの全体像をざっくり整理してみた | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/strands-agents-2026-summary/</id>
+        <link href="https://dev.classmethod.jp/articles/strands-agents-2026-summary/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790874980/eyecatch/jwxssnrw4pk9ej29hn8k.png" type="image/png"/>
+        <updated>2026-12-31T08:05:33.000Z</updated>
+        <summary type="html"><![CDATA[この一年で増えたStrandsの機能をざっくり整理してみました！良いお年をお過ごしくださいー！]]></summary>
+        <content type="html"><![CDATA[この一年で増えたStrandsの機能をざっくり整理してみました！良いお年をお過ごしくださいー！]]></content>
+        <author>
+            <name>神野 雄大</name>
+        </author>
+        <published>2026-12-31T08:05:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Grafana] Ductus で、DynamoDB の最新値を部屋ごとにアラートで監視し、Slack に通知してみました | DevelopersIO]]></title>
+        <id>https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-multi-dimensional-alert-slack/</id>
+        <link href="https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-multi-dimensional-alert-slack/"/>
+        <link rel="enclosure" href="https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1794694548/eyecatch/voyfgrlmjjwcswviu8xi.png" type="image/png"/>
+        <updated>2026-12-31T07:50:10.000Z</updated>
+        <summary type="html"><![CDATA[DynamoDB のセンサーデータを Grafana のアラート機能で監視し、Slack に通知する仕組みを Ductus を使って構築しました。部屋ごとに温度を評価する多次元アラートの実装方法と、設定ファイルでの運用について紹介します。]]></summary>
+        <content type="html"><![CDATA[DynamoDB のセンサーデータを Grafana のアラート機能で監視し、Slack に通知する仕組みを Ductus を使って構築しました。部屋ごとに温度を評価する多次元アラートの実装方法と、設定ファイルでの運用について紹介します。]]></content>
+        <author>
+            <name>SIN@製造BT部</name>
+        </author>
+        <published>2026-12-31T07:50:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open | Latent Space]]></title>
+        <id>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</id>
+        <link href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png" type="image/png"/>
+        <updated>2026-12-31T06:33:49.000Z</updated>
+        <summary type="html"><![CDATA[December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS]]></summary>
+        <content type="html"><![CDATA[December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS]]></content>
+        <author>
+            <name>swyx .ai</name>
+        </author>
+        <category label="ainews: weekday roundups"/>
+        <published>2026-12-31T06:33:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workerへ画像バッファを渡したらプレビューが消えた：Transferableの所有権を確認する | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/valleywag/articles/10063535d61445</id>
+        <link href="https://zenn.dev/valleywag/articles/10063535d61445"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--sFL4w4j3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Worker%25E3%2581%25B8%25E7%2594%25BB%25E5%2583%258F%25E3%2583%2590%25E3%2583%2583%25E3%2583%2595%25E3%2582%25A1%25E3%2582%2592%25E6%25B8%25A1%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2583%2597%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%258C%25E6%25B6%2588%25E3%2581%2588%25E3%2581%259F%25EF%25BC%259ATransferable%25E3%2581%25AE%25E6%2589%2580%25E6%259C%2589%25E6%25A8%25A9%25E3%2582%2592%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:valleywag%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvdi5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-31T06:16:22.000Z</updated>
+        <summary type="html"><![CDATA[背景処理をWorkerへ移したところ、処理結果は返るのに、メインスレッド側で元画像の再描画ができなくなった。こんな場合は、マスクの計算より先に、postMessageで何を転送したかを見ます。ArrayBufferをtransfer listに入れると、送信元のバッファはdetachedになり、そのまま再利用できません。 ここでは、デコード済み画像の画素をUint8ClampedArrayで持ち、]]></summary>
+        <content type="html"><![CDATA[背景処理をWorkerへ移したところ、処理結果は返るのに、メインスレッド側で元画像の再描画ができなくなった。こんな場合は、マスクの計算より先に、postMessageで何を転送したかを見ます。ArrayBufferをtransfer listに入れると、送信元のバッファはdetachedになり、そのまま再利用できません。 ここでは、デコード済み画像の画素をUint8ClampedArrayで持ち、そのbufferをWorkerへ渡す構成を考えます。transfer listを省略した通常の構造化複製と、bufferを明示的に転送する処理では、送信後の所有関係が異なります。「別スレッドで読...]]></content>
+        <author>
+            <name>valleywag</name>
+        </author>
+        <published>2026-12-31T06:16:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[12,902 車種のホイール適合データをクライアント完結の SVG 断面図に落とし込む設計メモ | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/double2/articles/e2af0ab16c9fa4</id>
+        <link href="https://zenn.dev/double2/articles/e2af0ab16c9fa4"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--g_l2OQGk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:12%252C902%2520%25E8%25BB%258A%25E7%25A8%25AE%25E3%2581%25AE%25E3%2583%259B%25E3%2582%25A4%25E3%2583%25BC%25E3%2583%25AB%25E9%2581%25A9%25E5%2590%2588%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%2592%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2588%25E5%25AE%258C%25E7%25B5%2590%25E3%2581%25AE%2520SVG%2520%25E6%2596%25AD%25E9%259D%25A2%25E5%259B%25B3%25E3%2581%25AB%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E8%25BE%25BC%25E3%2582%2580%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Double2Dev%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM0ZGJhZGU1ZmIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-31T06:02:47.000Z</updated>
+        <summary type="html"><![CDATA[車種選択（Make / Model / Year）から純正ホイール仕様を引き当て、社外ホイールとのクリアランス差を描画するツールを作ろうとすると、最初に迷うのが「外部 Fitment API を叩くか、静的データで持つか」という点です。 Wheel-Size などの商用 API は世界中のマイナー車種まで網羅している反面、年額 $450〜$2,000 規模のランニングコストとリクエスト遅延が発生し]]></summary>
+        <content type="html"><![CDATA[車種選択（Make / Model / Year）から純正ホイール仕様を引き当て、社外ホイールとのクリアランス差を描画するツールを作ろうとすると、最初に迷うのが「外部 Fitment API を叩くか、静的データで持つか」という点です。 Wheel-Size などの商用 API は世界中のマイナー車種まで網羅している反面、年額 $450〜$2,000 規模のランニングコストとリクエスト遅延が発生します。一方で、北米市場の 1992〜2026 年モデルに範囲を絞り、内装グレード違いの重複行（Trim Bloat）を正規化すると、実は 12,902 レコードまで圧縮できます。 この規模なら、...]]></content>
+        <author>
+            <name>Double2Dev</name>
+        </author>
+        <published>2026-12-31T06:02:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[人間と、AIと。-- Vue Fes Japan 2026 参加レポート-- | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/naoto_anzai/articles/a917655df2f6cc</id>
+        <link href="https://zenn.dev/naoto_anzai/articles/a917655df2f6cc"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--ytDiZzob--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25A8%25E3%2580%2581AI%25E3%2581%25A8%25E3%2580%2582--%2520Vue%2520Fes%2520Japan%25202026%2520%25E5%258F%2582%25E5%258A%25A0%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588--%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25AE%25E3%2583%25BC%25E3%2581%25A8%2528%25E3%2583%259D%25E3%2583%2583%25E3%2582%25BF%25E3%2583%25BC%2529%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzOTM0MzBjMzkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-31T02:12:58.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、初めまして。ポッターです。。。 長岡技術科学大学で、情報工学を専攻しています。 最近、NUTMEGという学生団体に所属して活動し始めました。 今年がもう終わるなんて、、信じられないです。。。 エンドレスエイトみたいに、永遠に終わらない年末にならないかな。。。 まあ、それは置いておいて。 記念すべき私の初ブログでは、2026年10月24日に大手町プレイス ホール＆カンファレンスで開かれた]]></summary>
+        <content type="html"><![CDATA[こんにちは、初めまして。ポッターです。。。 長岡技術科学大学で、情報工学を専攻しています。 最近、NUTMEGという学生団体に所属して活動し始めました。 今年がもう終わるなんて、、信じられないです。。。 エンドレスエイトみたいに、永遠に終わらない年末にならないかな。。。 まあ、それは置いておいて。 記念すべき私の初ブログでは、2026年10月24日に大手町プレイス ホール＆カンファレンスで開かれた「Vue Fes Japan 2026」について、私が感じたこと、考えたことについて書いていこうと思います。 Vue Fesへの参加は今回が初めてで、実は、Vueのコードはほとんど書いたことがあ...]]></content>
+        <author>
+            <name>のーと(ポッター)</name>
+        </author>
+        <published>2026-12-31T02:12:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[遅延読み込みの画像を漏らさず、Playwrightでページ全体のスクリーンショットを撮る | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/imagey/articles/d43139567263e7</id>
+        <link href="https://zenn.dev/imagey/articles/d43139567263e7"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--m8zuiJcN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2581%2585%25E5%25BB%25B6%25E8%25AA%25AD%25E3%2581%25BF%25E8%25BE%25BC%25E3%2581%25BF%25E3%2581%25AE%25E7%2594%25BB%25E5%2583%258F%25E3%2582%2592%25E6%25BC%258F%25E3%2582%2589%25E3%2581%2595%25E3%2581%259A%25E3%2580%2581Playwright%25E3%2581%25A7%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E5%2585%25A8%25E4%25BD%2593%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588%25E3%2582%2592%25E6%2592%25AE%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Imagey%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvaS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-31T01:46:58.000Z</updated>
+        <summary type="html"><![CDATA[公開されている天文台のイベント案内ページを、年度の切り替わり前に記録として保存する場面を考えます。Playwrightの fullPage: true でページ全体のスクリーンショットは撮れますが、スクロールして初めて読み込まれる画像は、撮影したファイルの中で空欄になることがあります。ここでは、撮影前に下までスクロールし、画像の読み込み状態を確かめてから保存する方法をまとめます。 対象は、ページ自]]></summary>
+        <content type="html"><![CDATA[公開されている天文台のイベント案内ページを、年度の切り替わり前に記録として保存する場面を考えます。Playwrightの fullPage: true でページ全体のスクリーンショットは撮れますが、スクロールして初めて読み込まれる画像は、撮影したファイルの中で空欄になることがあります。ここでは、撮影前に下までスクロールし、画像の読み込み状態を確かめてから保存する方法をまとめます。 対象は、ページ自体が縦にスクロールする一般的なWebページです。Node.jsとPlaywrightを使います。 loading="lazy" が付いた画像は、表示領域に近づくまで取得が後回しになることがありま...]]></content>
+        <author>
+            <name>Imagey</name>
+        </author>
+        <published>2026-12-31T01:46:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Operational の HTTP 記録と、Connection healthy の接続記録を同じ可用性として扱わない | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/yuli626/articles/3233c61d3fb7a2</id>
+        <link href="https://zenn.dev/yuli626/articles/3233c61d3fb7a2"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--D0CnX9KT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Operational%2520%25E3%2581%25AE%2520HTTP%2520%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%25A8%25E3%2580%2581Connection%2520healthy%2520%25E3%2581%25AE%25E6%258E%25A5%25E7%25B6%259A%25E8%25A8%2598%25E9%258C%25B2%25E3%2582%2592%25E5%2590%258C%25E3%2581%2598%25E5%258F%25AF%25E7%2594%25A8%25E6%2580%25A7%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%25E6%2589%25B1%25E3%2582%258F%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yuli%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA3NzM1NzFiNmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-31T01:27:57.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、公開 UI を外から読んだデザインメモです。ソースコード、非公開のアーキテクチャ、内部ベンチマーク、本番の内部状態にはアクセスしていません。図と型定義は議論用の提案であり、実装の再現ではありません。 ドキュメントの同期や検索の回答が止まったとき、状態ページのラベルが緑系に見えると、「サービスは生きている」と畳みたくなります。問題は色の不足ではなく、ラベルがどの層の測定から作られているか]]></summary>
+        <content type="html"><![CDATA[この記事は、公開 UI を外から読んだデザインメモです。ソースコード、非公開のアーキテクチャ、内部ベンチマーク、本番の内部状態にはアクセスしていません。図と型定義は議論用の提案であり、実装の再現ではありません。 ドキュメントの同期や検索の回答が止まったとき、状態ページのラベルが緑系に見えると、「サービスは生きている」と畳みたくなります。問題は色の不足ではなく、ラベルがどの層の測定から作られているかを見落としやすいことです。HTTP チェックの成功から作られたラベルと、接続チェックの成功から作られたラベルは、同じ見た目でも意味が違います。 対象は、公開されている GetStatus AI ...]]></content>
+        <author>
+            <name>Yuli</name>
+        </author>
+        <published>2026-12-31T01:27:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | Hugging Face - Blog]]></title>
+        <id>https://huggingface.co/blog/agentic-resource-discovery</id>
+        <link href="https://huggingface.co/blog/agentic-resource-discovery"/>
+        <link rel="enclosure" href="https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif" type="image/gif"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <published>2026-12-31T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure | Latent Space]]></title>
+        <id>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</id>
+        <link href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/d7e4805f773c22889bc84e45c89c68431a5faf77930325ad07f385e47409f1f2.png" type="image/png"/>
+        <updated>2026-12-30T22:45:31.000Z</updated>
+        <summary type="html"><![CDATA[Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own]]></summary>
+        <content type="html"><![CDATA[Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own]]></content>
+        <author>
+            <name>Basil Chatha</name>
+        </author>
+        <published>2026-12-30T22:45:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DXL calls off merger with plus-apparel conglomerate FullBeauty | Retail Dive - Latest News]]></title>
+        <id>https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/</id>
+        <link href="https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/"/>
+        <link rel="enclosure" href="https://imgproxy.divecdn.com/4Dkim-uGBok3xSKBSw2VX6xvkjW2J7T4y13eua-5Ebk/g:nowe:0:81/c:1280:723/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fOS5qcGVn.webp" type="image/webp"/>
+        <updated>2026-12-30T22:14:00.000Z</updated>
+        <summary type="html"><![CDATA[A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second thoughts.]]></summary>
+        <content type="html"><![CDATA[A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second thoughts.]]></content>
+        <author>
+            <name>Daphne Howland</name>
+        </author>
+        <published>2026-12-30T22:14:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Embedding a GoHighLevel Booking Calendar on External Websites | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/faizansadaqat/articles/1813ea862bf298</id>
+        <link href="https://zenn.dev/faizansadaqat/articles/1813ea862bf298"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--9TxDSq1N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Embedding%2520a%2520GoHighLevel%2520Booking%2520Calendar%2520on%2520External%2520Webs...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Faizan%2520Sadaqat%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U0MDAyZWRhOTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T22:08:45.000Z</updated>
+        <summary type="html"><![CDATA[Faizan Sadaqat here. A business doesn't always want to rebuild its entire website just to use GoHighLevel for scheduling. Many companies keep a website written in plain HTML, WordPress or a JavaScript]]></summary>
+        <content type="html"><![CDATA[Faizan Sadaqat here. A business doesn't always want to rebuild its entire website just to use GoHighLevel for scheduling. Many companies keep a website written in plain HTML, WordPress or a JavaScript framework, while their staff manage appointments in HighLevel. An embedded calendar connects tho...]]></content>
+        <author>
+            <name>Faizan Sadaqat</name>
+        </author>
+        <published>2026-12-30T22:08:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vue Fes Japan 2026に長崎から参加してきました！ | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/ut42tech/articles/ut42tech-vuefes-japan-2026</id>
+        <link href="https://zenn.dev/ut42tech/articles/ut42tech-vuefes-japan-2026"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--Okx1fvvQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Vue%2520Fes%2520Japan%25202026%25E3%2581%25AB%25E9%2595%25B7%25E5%25B4%258E%25E3%2581%258B%25E3%2582%2589%25E5%258F%2582%25E5%258A%25A0%25E3%2581%2597%25E3%2581%25A6%25E3%2581%258D%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Takuya%2520Uehara%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJjOTFhNDUzZWMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T14:35:56.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Takuya（X：@ut42tech）です。 長崎大学の大学院生で、MRとAIエージェントの研究をしています。長崎の学生エンジニアコミュニティChoTechの代表もやっています。普段書いているのはReactやNext.jsで、実はVueはあまり触っていません。 そんな自分が、2026年10月24日に東京の大手町で開催されたVue Fes Japan 2026に、学生支援制度を使って参加]]></summary>
+        <content type="html"><![CDATA[こんにちは、Takuya（X：@ut42tech）です。 長崎大学の大学院生で、MRとAIエージェントの研究をしています。長崎の学生エンジニアコミュニティChoTechの代表もやっています。普段書いているのはReactやNext.jsで、実はVueはあまり触っていません。 そんな自分が、2026年10月24日に東京の大手町で開催されたVue Fes Japan 2026に、学生支援制度を使って参加してきました。 結論から言うと、めちゃくちゃ楽しかったです。フロントエンドってやっぱり面白いなと、改めて惚れ直して帰ってきました。 会場の入口。フォントやロゴが好きなので、こういうのに弱い ちな...]]></content>
+        <author>
+            <name>Takuya Uehara</name>
+        </author>
+        <published>2026-12-30T14:35:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Ecommerce Tools: December 30, 2026 | Practical Ecommerce]]></title>
+        <id>https://www.practicalecommerce.com/?p=1569852</id>
+        <link href="https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026"/>
+        <link rel="enclosure" href="https://www.practicalecommerce.com/wp-content/uploads/2026/12/New-Ecommerce-Tools_123026.jpg" type="image/jpg"/>
+        <updated>2026-12-30T13:02:01.000Z</updated>
+        <summary type="html"><![CDATA[New tools this week include product analytics, Meta ad tracking, global sourcing, agentic finance, AI sales agents, Amazon dropshipping, digital gift cards, and more.The post New Ecommerce Tools: Dece]]></summary>
+        <content type="html"><![CDATA[New tools this week include product analytics, Meta ad tracking, global sourcing, agentic finance, AI sales agents, Amazon dropshipping, digital gift cards, and more.The post New Ecommerce Tools: December 30, 2026 appeared first on Practical Ecommerce.]]></content>
+        <author>
+            <name>Sig Ueland</name>
+        </author>
+        <category label="Platforms &amp; Apps"/>
+        <published>2026-12-30T13:02:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Helen Toner | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/30/helen-toner/</id>
+        <link href="https://simonwillison.net/2026/Dec/30/helen-toner/"/>
+        <updated>2026-12-30T12:44:22.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"&gt;&lt;p&gt;If Google's model weights were &lt;em&gt;not&lt;/em&gt; stolen, they should make that crystal clear immediately. The current announceme]]></summary>
+        <content type="html"><![CDATA[ &lt;blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"&gt;&lt;p&gt;If Google's model weights were &lt;em&gt;not&lt;/em&gt; stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&lt;/p&gt;&lt;/blockquote&gt;&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/hlntnr/status/2138042531569188966"&gt;Helen Toner&lt;/a&gt;, responding to Google's frustratingl]]></content>
+        <published>2026-12-30T12:44:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[端末の書体が違っても、見出しの文字を真ん中に: CSS の text-box | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/annrie/articles/css-text-box-heading</id>
+        <link href="https://zenn.dev/annrie/articles/css-text-box-heading"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--p-EDUxNX--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25AB%25AF%25E6%259C%25AB%25E3%2581%25AE%25E6%259B%25B8%25E4%25BD%2593%25E3%2581%258C%25E9%2581%2595%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E8%25A6%258B%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25AE%25E6%2596%2587%25E5%25AD%2597%25E3%2582%2592%25E7%259C%259F%25E3%2582%2593%25E4%25B8%25AD%25E3%2581%25AB%253A%2520CSS%2520%25E3%2581%25AE%2520text-box%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:annrie%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2c0YmRzYzZ3ZzhRRTlUSGtfb0VWMFlqTE5LbFVDNlI4aFVBUS00RXowPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T12:39:39.000Z</updated>
+        <summary type="html"><![CDATA[私のサイト（phantomoon.com、WordPress の自作テーマ）の記事では、大見出しの左に太い線、下に点線を引いています。その枠の余白は上が 11px、下が 6px でした。 上下で 5px 違います。文字を真ん中に見せるための手調整に見えますが、いまの見え方に合っているのかを測ったことはありませんでした。 Mac で Chrome と同じエンジンを使って測ると、文字の上の空きは 17]]></summary>
+        <content type="html"><![CDATA[私のサイト（phantomoon.com、WordPress の自作テーマ）の記事では、大見出しの左に太い線、下に点線を引いています。その枠の余白は上が 11px、下が 6px でした。 上下で 5px 違います。文字を真ん中に見せるための手調整に見えますが、いまの見え方に合っているのかを測ったことはありませんでした。 Mac で Chrome と同じエンジンを使って測ると、文字の上の空きは 17.7px、下の空きは 12.4px でした。上のほうが 5px ほど広く、文字は真ん中より下に寄っています。しかも、ほかの端末の書体に替えると、ずれ方が変わりました。 この記事では、見出しの文字...]]></content>
+        <author>
+            <name>annrie</name>
+        </author>
+        <published>2026-12-30T12:39:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Solid.js2.0のチュートリアルを終えて、つまずいたところまとめ | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/ryuta09/articles/bf4eaeaca0b50e</id>
+        <link href="https://zenn.dev/ryuta09/articles/bf4eaeaca0b50e"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--br0V64AA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Solid.js2.0%25E3%2581%25AE%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2588%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%2592%25E7%25B5%2582%25E3%2581%2588%25E3%2581%25A6%25E3%2580%2581%25E3%2581%25A4%25E3%2581%25BE%25E3%2581%259A%25E3%2581%2584%25E3%2581%259F%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2582%2585%25E3%2581%2586%25E3%2581%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJmNTFjN2QxY2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T12:33:28.000Z</updated>
+        <summary type="html"><![CDATA[普段は業務のフロント側でReactを使用してますが、最近Solid.js2.0の話をよく耳にするようになりました。何やらReactよりも記述がシンプルになるとかならないとか... 一度どういうものか公式がチュートリアルを用意してくれていたのでそれを実際に進めていく中で、筆者がつまずいたところや感じたことをお伝えできたらと思います。 この記事は、2026年12月時点の公式チュートリアル（Solid.]]></summary>
+        <content type="html"><![CDATA[普段は業務のフロント側でReactを使用してますが、最近Solid.js2.0の話をよく耳にするようになりました。何やらReactよりも記述がシンプルになるとかならないとか... 一度どういうものか公式がチュートリアルを用意してくれていたのでそれを実際に進めていく中で、筆者がつまずいたところや感じたことをお伝えできたらと思います。 この記事は、2026年12月時点の公式チュートリアル（Solid.js 2.0.0）を元に書いています。 Reactであればコンポーネントの引数に対して分割代入ができます。 状態変化が起きるたびに再レンダリングをして状態を更新しますが、Solid.jsではコン...]]></content>
+        <author>
+            <name>りゅうた</name>
+        </author>
+        <published>2026-12-30T12:33:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIとサイトを作り直したら、最初の表示が2.4倍遅くなっていた ― 1つずつ外して測った高速化 | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/okinawasoftware/articles/1b69e53a2e2698</id>
+        <link href="https://zenn.dev/okinawasoftware/articles/1b69e53a2e2698"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--VfVxfP8X--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A8%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258A%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E8%25A1%25A8%25E7%25A4%25BA%25E3%2581%258C2.4%25E5%2580%258D%25E9%2581%2585%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2520%25E2%2580%2595%25201%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E5%25A4%2596%25E3%2581%2597%25E3%2581%25A6%25E6%25B8%25AC%25E3%2581%25A3%25E3%2581%259F%25E9%25AB%2598%25E9%2580%259F%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Okinawa%2520Software%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUdvSXJBbWhuSG5iNVpVdS0zeExxY25ONDR5eXRxMlFRaUxPVnlaTEpkUTd6bG04cz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T12:31:57.000Z</updated>
+        <summary type="html"><![CDATA[個人で運営しているサイトのトップページを、AI(Claude)と一緒に作り直しました。明るい色にして、アプリの体験版をその場で押して試せるようにしたものです。見た目も動きも確かめて公開し、満足していました。 そのあと、自分のスマホで開いてみて、ふと気になりました。出来はとてもいい。でも、速度は遅くなっていないか。 測ってみると、本当に遅くなっていました。作り直す前は、遅い回線でも約1.1秒で何かが]]></summary>
+        <content type="html"><![CDATA[個人で運営しているサイトのトップページを、AI(Claude)と一緒に作り直しました。明るい色にして、アプリの体験版をその場で押して試せるようにしたものです。見た目も動きも確かめて公開し、満足していました。 そのあと、自分のスマホで開いてみて、ふと気になりました。出来はとてもいい。でも、速度は遅くなっていないか。 測ってみると、本当に遅くなっていました。作り直す前は、遅い回線でも約1.1秒で何かが表示されていたのに、新しいページは2.5秒たっても真っ白だったのです。 ところが、調べていくと不思議なことが分かりました。主な文章が出るまでの時間は、作り直す前とほとんど変わっていませんでした。...]]></content>
+        <author>
+            <name>Okinawa Software Lab</name>
+        </author>
+        <published>2026-12-30T12:31:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AINews] AI Engineer Europe: the Major Themes of 2027 | Latent Space]]></title>
+        <id>https://latent.space/p/ainews-gemini-4-breach/</id>
+        <link href="https://latent.space/p/ainews-gemini-4-breach/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/ainews-gemini-4-breach/7c340e73cd3cee025e77219e7cd76c4ef06369e14d4cbb7f70b567dee4bef001.png" type="image/png"/>
+        <updated>2026-12-30T10:40:07.000Z</updated>
+        <summary type="html"><![CDATA[December 29, 2026 — CFP closes tomorrow!]]></summary>
+        <content type="html"><![CDATA[December 29, 2026 — CFP closes tomorrow!]]></content>
+        <author>
+            <name>swyx .ai</name>
+        </author>
+        <category label="ainews: weekday roundups"/>
+        <published>2026-12-30T10:40:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UnoCSS の duration が、書いていない要素にも伝わっていた | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/annrie/articles/unocss-duration-inheritance</id>
+        <link href="https://zenn.dev/annrie/articles/unocss-duration-inheritance"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--arag3ijA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:UnoCSS%2520%25E3%2581%25AE%2520duration%2520%25E3%2581%258C%25E3%2580%2581%25E6%259B%25B8%25E3%2581%2584%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E8%25A6%2581%25E7%25B4%25A0%25E3%2581%25AB%25E3%2582%2582%25E4%25BC%259D%25E3%2582%258F%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:annrie%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2c0YmRzYzZ3ZzhRRTlUSGtfb0VWMFlqTE5LbFVDNlI4aFVBUS00RXowPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T10:16:59.000Z</updated>
+        <summary type="html"><![CDATA[私のサイト（phantomoon.com、WordPress の自作テーマ）では、記事の下に「関連記事」のカードを並べています。カーソルを合わせると影が大きくなります。 スタイルは UnoCSS で付けていて、カードのクラスはこうです。 影の変化には transition-shadow を使い、変化にかける時間は書いていません。書かなければ標準の 0.15 秒になるはずです。 ところが、UnoCS]]></summary>
+        <content type="html"><![CDATA[私のサイト（phantomoon.com、WordPress の自作テーマ）では、記事の下に「関連記事」のカードを並べています。カーソルを合わせると影が大きくなります。 スタイルは UnoCSS で付けていて、カードのクラスはこうです。 影の変化には transition-shadow を使い、変化にかける時間は書いていません。書かなければ標準の 0.15 秒になるはずです。 ところが、UnoCSS を 66.13.0 から 66.15.0 に上げる前に今の動きを測ると、このカードは 0.5 秒かかっていました。カードのクラスにも、すぐ外側の要素にも、500 という数字はありません。 こ...]]></content>
+        <author>
+            <name>annrie</name>
+        </author>
+        <published>2026-12-30T10:16:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vue Fes Japan 2026 学生支援参加レポート | Zennの「frontend」のフィード]]></title>
+        <id>https://zenn.dev/koseeee_27/articles/vuefes-2026-student-report</id>
+        <link href="https://zenn.dev/koseeee_27/articles/vuefes-2026-student-report"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--geW-ftr8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Vue%2520Fes%2520Japan%25202026%2520%25E5%25AD%25A6%25E7%2594%259F%25E6%2594%25AF%25E6%258F%25B4%25E5%258F%2582%25E5%258A%25A0%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kose27%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFRlNlRwc3lnUFVXTnVhZENRRVZrYVhjeTM3em14RTgyeXNNeUFHV1JneVlhcHFPTT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T08:27:59.000Z</updated>
+        <summary type="html"><![CDATA[2026年10月24日（土）にVue Fes Japan 2026 に行ってきました‼️今回は学生支援で参加させていただきました。運営のみなさん、学生支援スポンサーのみなさん、貴重な機会をいただき本当にありがとうございます。 とにかく学生エンジニアとしてモチベーションが上がったカンファレンスでした。それと同時に、自分がどこにモチベーションが湧くのかが見えてきた 1 日でもありました。 はじめに少し]]></summary>
+        <content type="html"><![CDATA[2026年10月24日（土）にVue Fes Japan 2026 に行ってきました‼️今回は学生支援で参加させていただきました。運営のみなさん、学生支援スポンサーのみなさん、貴重な機会をいただき本当にありがとうございます。 とにかく学生エンジニアとしてモチベーションが上がったカンファレンスでした。それと同時に、自分がどこにモチベーションが湧くのかが見えてきた 1 日でもありました。 はじめに少しだけ自己紹介をしておくと、近畿大学 情報学部の学部 4 年生で、来春から大学院に進学予定です。普段は大阪に住んでいて、長期インターンで Web アプリ開発をしたり、たまにハッカソンに参加したりし...]]></content>
+        <author>
+            <name>kose27</name>
+        </author>
+        <published>2026-12-30T08:27:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか | 株式会社ログラス テックブログのフィード]]></title>
+        <id>https://zenn.dev/loglass/articles/acbc2877bf6d42</id>
+        <link href="https://zenn.dev/loglass/articles/acbc2877bf6d42"/>
+        <link rel="enclosure" href="https://res.cloudinary.com/zenn/image/upload/s--0yZL7Z_5--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AF%25E3%2583%25B3%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2583%2591%25E3%2582%25B9%25E3%2583%25AF%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25AF%25E3%2583%2595%25E3%2582%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%2592%25E9%2598%25B2%25E3%2581%2592%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E3%2583%2591%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25BC%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259C%25E9%2598%25B2%25E3%2581%2592%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Ryoya%2520Fukudo%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRlNWQ4ZTRjZjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%25AD%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25B9%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA5NTQ0ODkwMDguanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" type="image/png"/>
+        <updated>2026-12-30T02:08:33.000Z</updated>
+        <summary type="html"><![CDATA[この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！ 4年間連続達成まで残り36週となりました！ パスキーは登録したサイトのドメインを表す Relying Party ID（RP ID）に結びつくので、別のドメインの偽サイトではブラウザが止める RP ID を上位のドメインにすると同じドメインの別ページはブラウザを通り、止まるのはサー]]></summary>
+        <content type="html"><![CDATA[この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！ 4年間連続達成まで残り36週となりました！ パスキーは登録したサイトのドメインを表す Relying Party ID（RP ID）に結びつくので、別のドメインの偽サイトではブラウザが止める RP ID を上位のドメインにすると同じドメインの別ページはブラウザを通り、止まるのはサーバーが送信元のページ（origin）を絞っている場合だけ 手入力するワンタイムパスワードは、偽サイトから転送されると突破されるので、NIST はフィッシング耐性ありとみなしていない この記事では...]]></content>
+        <author>
+            <name>Ryoya Fukudo</name>
+        </author>
+        <published>2026-12-30T02:08:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jarvis | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/30/jarvis/</id>
+        <link href="https://simonwillison.net/2026/Dec/30/jarvis/"/>
+        <updated>2026-12-30T01:28:11.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &lt;em&gt;and sends to the printer&lt;/em&gt;, is the most Tony Stark Jarvis experie]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &lt;em&gt;and sends to the printer&lt;/em&gt;, is the most Tony Stark Jarvis experience I've ever had.&lt;/p&gt; &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/3d-printing"&gt;3d-printing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="htt]]></content>
+        <published>2026-12-30T01:28:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Amos Wenger | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/30/amos-wenger/</id>
+        <link href="https://simonwillison.net/2026/Dec/30/amos-wenger/"/>
+        <updated>2026-12-30T01:19:23.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;blockquote cite="https://fasterthanli.me/articles/where-to-find-me-2027"&gt;&lt;p&gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexi]]></summary>
+        <content type="html"><![CDATA[ &lt;blockquote cite="https://fasterthanli.me/articles/where-to-find-me-2027"&gt;&lt;p&gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.&lt;/p&gt;&lt;p&gt;For me, it feels like I’ve graduated to a new level of agency.&lt;/p&gt;&lt;p&gt;I never wanted to be a software engineer, or an artisanal coder.&lt;/p&gt;&lt;p&gt;As a kid? I wanted to be an &lt;em&gt;invento]]></content>
+        <published>2026-12-30T01:19:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sales Marker、NTTデータ・ウェーブの新規開拓を支援　有効商談数は年間約10件→60件に | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78435</id>
+        <link href="https://markezine.jp/article/detail/78435"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78435/78435_ogp_ver2.png" type="image/png"/>
+        <updated>2026-12-29T22:00:00.000Z</updated>
+        <published>2026-12-29T22:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram | Latent Space]]></title>
+        <id>https://latent.space/p/dailygram/</id>
+        <link href="https://latent.space/p/dailygram/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/dailygram/52bbb585e936198bf24f7f063dc7240c6a0f0cef4f3645e6db8fe2808bef7c52.png" type="image/png"/>
+        <updated>2026-12-29T21:57:06.000Z</updated>
+        <summary type="html"><![CDATA[You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founde]]></summary>
+        <content type="html"><![CDATA[You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...]]></content>
+        <author>
+            <name>Latent.Space</name>
+        </author>
+        <published>2026-12-29T21:57:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette video advent calendar retrospective | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</id>
+        <link href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp" type="image/webp"/>
+        <updated>2026-12-29T20:24:35.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;From December 1st to 25th I published &lt;a href="https://datasette.io/advent#2026"&gt;a short daily video&lt;/a&gt; illustrating one of the features that we added to the Datasette ecosystem of tools over the]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;From December 1st to 25th I published &lt;a href="https://datasette.io/advent#2026"&gt;a short daily video&lt;/a&gt; illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp" alt="A grid of 25 video thumbnails - day one is Large CSV imports]]></content>
+        <published>2026-12-29T20:24:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ecommerce Gifting Lessons from KiwiCo | Practical Ecommerce]]></title>
+        <id>https://www.practicalecommerce.com/?p=1569775</id>
+        <link href="https://www.practicalecommerce.com/ecommerce-gifting-lessons-from-kiwico"/>
+        <link rel="enclosure" href="https://www.practicalecommerce.com/wp-content/uploads/2026/12/Ecommerce-Gifting-Lessons-from-KiwiCo.jpg" type="image/jpg"/>
+        <updated>2026-12-29T14:56:30.000Z</updated>
+        <summary type="html"><![CDATA[The provider of activity and learning crates for children elevates the entire gift-buying experience. The post Ecommerce Gifting Lessons from KiwiCo appeared first on Practical Ecommerce.]]></summary>
+        <content type="html"><![CDATA[The provider of activity and learning crates for children elevates the entire gift-buying experience. The post Ecommerce Gifting Lessons from KiwiCo appeared first on Practical Ecommerce.]]></content>
+        <author>
+            <name>Lihi Lothan</name>
+        </author>
+        <category label="Conversion"/>
+        <published>2026-12-29T14:56:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+        <id>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</id>
+        <link href="https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"/>
+        <link rel="enclosure" href="https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg" type="image/jpg"/>
+        <updated>2026-12-29T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and au]]></summary>
+        <content type="html"><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.]]></content>
+        <author>
+            <name>hello@smashingmagazine.com (Mythili Raju)</name>
+        </author>
+        <published>2026-12-29T10:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion | Latent Space]]></title>
+        <id>https://latent.space/p/ainews-declaude/</id>
+        <link href="https://latent.space/p/ainews-declaude/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png" type="image/png"/>
+        <updated>2026-12-29T06:27:20.000Z</updated>
+        <summary type="html"><![CDATA[December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.]]></summary>
+        <content type="html"><![CDATA[December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.]]></content>
+        <author>
+            <name>swyx .ai</name>
+        </author>
+        <category label="ainews: weekday roundups"/>
+        <published>2026-12-29T06:27:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jetpack Compose移行期におけるViewable Impression計測基盤の設計 | ZOZO TECH BLOG]]></title>
+        <id>https://techblog.zozo.com/entry/compose-viewable-impression</id>
+        <link href="https://techblog.zozo.com/entry/compose-viewable-impression"/>
+        <link rel="enclosure" href="https://cdn.image.st-hatena.com/image/scale/498ef8da036e4a0599420c87f4033f77709f38f2/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fv%2Fvasilyjp%2F20261222%2F20261222201610.png" type="image/png"/>
+        <updated>2026-12-29T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめに こんにちは、ZOZOTOWN開発本部 ディスカバリー開発部 Android2ブロックの高橋です。普段はZOZOTOWNのAndroidアプリ開発を担当しています。 ZOZOTOWNでは、ユーザーが画面上のコンテンツを実際に目にしたことを表すViewable Impressionを計測し、施策の改善に活用しています。ZOZOTOWNのAndroidアプリは現在ViewからJetpack C]]></summary>
+        <content type="html"><![CDATA[はじめに こんにちは、ZOZOTOWN開発本部 ディスカバリー開発部 Android2ブロックの高橋です。普段はZOZOTOWNのAndroidアプリ開発を担当しています。 ZOZOTOWNでは、ユーザーが画面上のコンテンツを実際に目にしたことを表すViewable Impressionを計測し、施策の改善に活用しています。ZOZOTOWNのAndroidアプリは現在ViewからJetpack Compose（以下、Compose）への移行の途中にあり、Composableは画面によってさまざまな環境に置かれています。本記事では、それらに共通して適用できるViewable Impression…]]></content>
+        <published>2026-12-29T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大阪シーリング印刷、SansanとSFA連携で顧客データの入力・更新工数を年間約7,370時間削減 | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78434</id>
+        <link href="https://markezine.jp/article/detail/78434"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78434/78434_OGP.jpg" type="image/jpg"/>
+        <updated>2026-12-28T22:00:00.000Z</updated>
+        <published>2026-12-28T22:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds | Latent Space]]></title>
+        <id>https://latent.space/p/ai-media-2026/</id>
+        <link href="https://latent.space/p/ai-media-2026/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/ai-media-2026/844e0046efd97053ce671e86f4b683e00424c3c179180871f4eb168e289993b0.png" type="image/png"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.]]></summary>
+        <content type="html"><![CDATA[In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.]]></content>
+        <author>
+            <name>Meg Tanaka</name>
+        </author>
+        <published>2026-12-28T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GenAI Search Trends at Year-End 2026 | Practical Ecommerce]]></title>
+        <id>https://www.practicalecommerce.com/?p=1569821</id>
+        <link href="https://www.practicalecommerce.com/genai-search-trends-at-year-end-2026"/>
+        <link rel="enclosure" href="https://www.practicalecommerce.com/wp-content/uploads/2026/12/GenAI-Search-Trends-at-Year-End-2026.jpeg" type="image/jpeg"/>
+        <updated>2026-12-28T14:25:25.000Z</updated>
+        <summary type="html"><![CDATA[Generative AI platforms need clicks, and optimizing for genAI and traditional search engines is largely the same.The post GenAI Search Trends at Year-End 2026 appeared first on Practical Ecommerce.]]></summary>
+        <content type="html"><![CDATA[Generative AI platforms need clicks, and optimizing for genAI and traditional search engines is largely the same.The post GenAI Search Trends at Year-End 2026 appeared first on Practical Ecommerce.]]></content>
+        <author>
+            <name>Ann Smarty</name>
+        </author>
+        <category label="SEO"/>
+        <published>2026-12-28T14:25:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年もお世話になったHCIの知見 - Cosense Skill &amp; CLI / MCPのAI機能開発で使っているもの | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/2026%E5%B9%B4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9FHCI%E3%81%AE%E7%9F%A5%E8%A6%8B_-_Cosense_Skill_&amp;_CLI_%2F_MCP%E3%81%AEAI%E6%A9%9F%E8%83%BD%E9%96%8B%E7%99%BA%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE</id>
+        <link href="https://scrapbox.io/shokai/2026%E5%B9%B4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9FHCI%E3%81%AE%E7%9F%A5%E8%A6%8B_-_Cosense_Skill_&amp;_CLI_%2F_MCP%E3%81%AEAI%E6%A9%9F%E8%83%BD%E9%96%8B%E7%99%BA%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-28T03:08:13.000Z</updated>
+        <summary type="html"><![CDATA[Cosense Skill &amp; CLIやCosense Remote MCP Serverのそこかしこに使ってるHCIの理論・知見を洗い出しましたshokai.icon 実装の内部で 設計作業や動作検証で Agent Skill作りの参考になりそうな物を中心に 2026年を振り返る普通の人間向けの認知・心理・ユーザーインタフェース・情報デザインの理論が、AI相手でも非常にうまく働くのが面白いなーと]]></summary>
+        <content type="html"><![CDATA[Cosense Skill &amp; CLIやCosense Remote MCP Serverのそこかしこに使ってるHCIの理論・知見を洗い出しましたshokai.icon 実装の内部で 設計作業や動作検証で Agent Skill作りの参考になりそうな物を中心に 2026年を振り返る普通の人間向けの認知・心理・ユーザーインタフェース・情報デザインの理論が、AI相手でも非常にうまく働くのが面白いなーと思いながら1年過ごしましたshokai.iconSignifier 指示のみに頼らず、AI用のUIを作って認知誘導している 熟練者と同等のCosense読み書きを実現するハーネスとAgent Skill CLIでAgent Skillの認知を誘導するパターンユーザビリティテスト 挙動の確認 Cosense Skill &amp; remote MCP serverのユーザビリティテストでは、AIに課題を渡し、どのツールをどう使うかを観察する]]></content>
+        <published>2026-12-28T03:08:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[出かけ先で、自宅のMacをClaudeに操作してもらう | hang-up]]></title>
+        <id>https://note.com/git_yamazaki/n/nfd145b13e37c</id>
+        <link href="https://note.com/git_yamazaki/n/nfd145b13e37c"/>
+        <link rel="enclosure" href="https://d2l930y2yx77uc.cloudfront.net/production/social_images/1987b849e73cb3d8641ee493b45608f0791740f9.png" type="image/png"/>
+        <updated>2026-12-28T02:58:15.000Z</updated>
+        <summary type="html"><![CDATA[Claudeを使って開発していると、Claudeの画面だけでは完結できないことがあります。時には、スペックの良いPCや、MacBook上で、専用ソフトを起動し、デバッグする必要があります。Claudeのアプリを開くと、左下に+があり、それを押してその他を選択すると、現在繋がっているデバイスが表示されます。選択したデバイス(コンピューター)のClaudeを動かすこともできます。私は、自宅であらかじめ]]></summary>
+        <content type="html"><![CDATA[Claudeを使って開発していると、Claudeの画面だけでは完結できないことがあります。時には、スペックの良いPCや、MacBook上で、専用ソフトを起動し、デバッグする必要があります。Claudeのアプリを開くと、左下に+があり、それを押してその他を選択すると、現在繋がっているデバイスが表示されます。選択したデバイス(コンピューター)のClaudeを動かすこともできます。私は、自宅であらかじめMacBookを起動しておき、外出先のiPhoneからClaudeを介して、Macbookの操作をすることができました。続きをみる]]></content>
+        <published>2026-12-28T02:58:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[在庫管理を“呼吸”のように。薬局の現場に通う『Musubi AI在庫管理』チームの総力戦 | KAKEHASHI Tech Blog]]></title>
+        <id>https://kakehashi-dev.hatenablog.com/entry/2026/12/28/110000</id>
+        <link href="https://kakehashi-dev.hatenablog.com/entry/2026/12/28/110000"/>
+        <link rel="enclosure" href="https://cdn.image.st-hatena.com/image/scale/ec5d05b603101cc1271a5337b27600f80ac01868/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkakehashi_dev%2F20261222%2F20261222145302.jpg" type="image/jpg"/>
+        <updated>2026-12-28T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[左から、エンジニアの清水翔太、プロダクトリードの渡部桂太、エンジニアの江藤優汰 お薬を切らせば患者さまがその日にお薬を受け取れず、余らせれば期限切れで廃棄になる。 そんな絶妙なバランスが求められる薬局の在庫管理にAIで挑み、リリースから5年を迎えたカケハシの『Musubi AI在庫管理』。チームのエンジニアは薬局の現場に足を運び、ときには自分たちの思い込みに気づきながら、薬剤師の皆さまが在庫を意識]]></summary>
+        <content type="html"><![CDATA[左から、エンジニアの清水翔太、プロダクトリードの渡部桂太、エンジニアの江藤優汰 お薬を切らせば患者さまがその日にお薬を受け取れず、余らせれば期限切れで廃棄になる。 そんな絶妙なバランスが求められる薬局の在庫管理にAIで挑み、リリースから5年を迎えたカケハシの『Musubi AI在庫管理』。チームのエンジニアは薬局の現場に足を運び、ときには自分たちの思い込みに気づきながら、薬剤師の皆さまが在庫を意識せず、本来の仕事に集中できる形を探ってきました。 そしていま、その積み重ねを会社全体の“総力戦”につなげ、持続可能な医療をつくる局面にいます。PdMとエンジニア2名に、チームの仕事への向き合い方と、そ…]]></content>
+        <published>2026-12-28T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[検便機能の「コードを読んでもわからないこと」をどう引き継ぐか | Timee Product Team Blog]]></title>
+        <id>https://tech.timee.co.jp/entry/2026/12/28/090000</id>
+        <link href="https://tech.timee.co.jp/entry/2026/12/28/090000"/>
+        <link rel="enclosure" href="https://cdn.image.st-hatena.com/image/scale/67c832235b26728ffb5566fe9cab372cc42d3b53/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Flime1024%2F20261223%2F20261223190818.png" type="image/png"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！CRE (Customer Reliability Engineering) の lime1024 です。 今は CRE にいるのですが、異動するまでタイミーの検便機能を立ち上げ期から担当していました。 異動にあたって検便を他のメンバーに引き継いだのですが、思っていたより大変でした。長く担当していたぶん知らない人が何に困るのか自分ではイメージできず、よく知っているはずなのにいざ引継ぎ資]]></summary>
+        <content type="html"><![CDATA[こんにちは！CRE (Customer Reliability Engineering) の lime1024 です。 今は CRE にいるのですが、異動するまでタイミーの検便機能を立ち上げ期から担当していました。 異動にあたって検便を他のメンバーに引き継いだのですが、思っていたより大変でした。長く担当していたぶん知らない人が何に困るのか自分ではイメージできず、よく知っているはずなのにいざ引継ぎ資料を書こうとすると何を書けばいいのかわかりませんでした。この記事では、検便でやってきたこととその引継ぎについて書きます。 前提として、技術的にむずかしい話は出てきません。検便でむずかしかったことのほと…]]></content>
+        <published>2026-12-28T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI活用から売り場改善まで。2026年のCommerceZine人気記事ランキングTOP20 | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78412</id>
+        <link href="https://markezine.jp/article/detail/78412"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78412/78412_fb.png" type="image/png"/>
+        <updated>2026-12-27T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年6月1日～12月24日の間に掲載した記事を、CommerceZine編集部が独自に集計し、ランキング化しました。本稿では、トップ20を発表します。ECzineからCommerceZineへと生まれ変わった2026年は、どのようなトピックに注目が集まったのでしょうか？]]></summary>
+        <content type="html"><![CDATA[2026年6月1日～12月24日の間に掲載した記事を、CommerceZine編集部が独自に集計し、ランキング化しました。本稿では、トップ20を発表します。ECzineからCommerceZineへと生まれ変わった2026年は、どのようなトピックに注目が集まったのでしょうか？]]></content>
+        <published>2026-12-27T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[同条件の取引先候補が複数あったら差がつく要素トップは「経営層・担当者の誠実さ」／IDEATECH調査 | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78431</id>
+        <link href="https://markezine.jp/article/detail/78431"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78431/78431_ogp_ver2.png" type="image/png"/>
+        <updated>2026-12-27T22:00:00.000Z</updated>
+        <published>2026-12-27T22:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dedicated cryptanalysis safeguards for Gemini | Google DeepMind News]]></title>
+        <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</id>
+        <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"/>
+        <link rel="enclosure" href="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" type="image//_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw"/>
+        <updated>2026-12-27T14:50:31.000Z</updated>
+        <published>2026-12-27T14:50:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Publishing Git repos with a static site generator | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/27/git-repos-static/</id>
+        <link href="https://simonwillison.net/2026/Dec/27/git-repos-static/"/>
+        <updated>2026-12-27T12:25:25.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://alexwlchan.net/2026/static-git/"&gt;Publishing Git repos with a static site generator&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;Lovely piece of work by Alex Chan, who migrated &lt;a href="https://alexwlc]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://alexwlchan.net/2026/static-git/"&gt;Publishing Git repos with a static site generator&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;Lovely piece of work by Alex Chan, who migrated &lt;a href="https://alexwlchan.net/projects/"&gt;their public projects&lt;/a&gt; from GitHub to their own static hosting by taking advantage of Git's "&lt;a href="https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol"&gt;dumb protocol&lt;/a&gt;", which supports serving a read-only copy of a repository using static fil]]></content>
+        <published>2026-12-27T12:25:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Endings and Beginnings | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</id>
+        <link href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"/>
+        <updated>2026-12-27T11:54:04.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&gt;Endings and Beginnings&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;Armin Ronacher's end-of-year review of the current state of agentic engineering]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&gt;Endings and Beginnings&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.&lt;/p&gt;&lt;p&gt;I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Many of the people I wo]]></content>
+        <published>2026-12-27T11:54:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[活動理論を物差しとしてAgent Skillをブラッシュアップする | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E6%B4%BB%E5%8B%95%E7%90%86%E8%AB%96%E3%82%92%E7%89%A9%E5%B7%AE%E3%81%97%E3%81%A8%E3%81%97%E3%81%A6Agent_Skill%E3%82%92%E3%83%96%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%A2%E3%83%83%E3%83%97%E3%81%99%E3%82%8B</id>
+        <link href="https://scrapbox.io/shokai/%E6%B4%BB%E5%8B%95%E7%90%86%E8%AB%96%E3%82%92%E7%89%A9%E5%B7%AE%E3%81%97%E3%81%A8%E3%81%97%E3%81%A6Agent_Skill%E3%82%92%E3%83%96%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%A2%E3%83%83%E3%83%97%E3%81%99%E3%82%8B"/>
+        <link rel="enclosure" href="https://scrapbox.io/files/6b111f8887cd2a47230a7fb4.png?type=thumbnail" type="image/png"/>
+        <updated>2026-12-27T11:03:41.000Z</updated>
+        <summary type="html"><![CDATA[レオンチェフの活動理論に基づいてAgent Skill内の記述を1つずつ見て、推論の飛躍が起きない様にするとよい activity / action / operationの3層構造このページでは、哲学部分を厳密に理解するのではなく、AIの推論と作業の過程を整理するヒントに使えるなあ程度に考える方法を説明しますshokai.icon 簡単に言うと、操作がおぼつかないとゲーム楽しめないとか、箸に慣れ]]></summary>
+        <content type="html"><![CDATA[レオンチェフの活動理論に基づいてAgent Skill内の記述を1つずつ見て、推論の飛躍が起きない様にするとよい activity / action / operationの3層構造このページでは、哲学部分を厳密に理解するのではなく、AIの推論と作業の過程を整理するヒントに使えるなあ程度に考える方法を説明しますshokai.icon 簡単に言うと、操作がおぼつかないとゲーム楽しめないとか、箸に慣れてないと楽しくお喋りしながら食事できない、みたいな感じです 詳しくはこのページ読んでから活動理論を読むといいAIは、最終的には正しいoperationを作らなければならない しかしユーザーはどのレベルで指示してくるかわからないAIへの指示は色々な粒度がある 例えば 昔のAIは「git diffで変更を確認してください」とか指示しないと、うまく動かなかった これはoperationで指示している 今のAIは「修正しました。見てみてください」で通じる これはactionで指示している]]></content>
+        <published>2026-12-27T11:03:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[画面外のShared Cursorを画面上下端に表示する | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E7%94%BB%E9%9D%A2%E5%A4%96%E3%81%AEShared_Cursor%E3%82%92%E7%94%BB%E9%9D%A2%E4%B8%8A%E4%B8%8B%E7%AB%AF%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B</id>
+        <link href="https://scrapbox.io/shokai/%E7%94%BB%E9%9D%A2%E5%A4%96%E3%81%AEShared_Cursor%E3%82%92%E7%94%BB%E9%9D%A2%E4%B8%8A%E4%B8%8B%E7%AB%AF%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T10:58:58.000Z</updated>
+        <summary type="html"><![CDATA[画面外にいる他人のカーソルの表現]]></summary>
+        <content type="html"><![CDATA[画面外にいる他人のカーソルの表現]]></content>
+        <published>2026-12-27T10:58:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workspace Awareness | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Workspace_Awareness</id>
+        <link href="https://scrapbox.io/shokai/Workspace_Awareness"/>
+        <link rel="enclosure" href="https://scrapbox.io/files/6b30ecf8224aec4fe13cabee.png?type=thumbnail" type="image/png"/>
+        <updated>2026-12-27T10:58:55.000Z</updated>
+        <summary type="html"><![CDATA[共有作業空間で、他の人がどこで何をしているか、状況の変化に応じて把握していること CSCWで、特にリアルタイムの共同作業を研究する時に使われる概念 Gutwin &amp; Greenberg (2002) A Descriptive Framework of Workspace Awareness for Real-Time GroupwareCarl Gutwin、Gwen Stark、Saul Gr]]></summary>
+        <content type="html"><![CDATA[共有作業空間で、他の人がどこで何をしているか、状況の変化に応じて把握していること CSCWで、特にリアルタイムの共同作業を研究する時に使われる概念 Gutwin &amp; Greenberg (2002) A Descriptive Framework of Workspace Awareness for Real-Time GroupwareCarl Gutwin、Gwen Stark、Saul Greenbergが1995年のSupport for Workspace Awareness in Educational Groupwareで、共同学習用のソフトウェアが支援すべき概念として提示した 2002年にGutwinとGreenbergが下記の論文で、他の参加者について何を把握するか、どう把握するか、それを共同作業にどう使うかを体系化した例えば、同じ文書を2人で編集している 相手の名前付きカーソルが第3段落にあり、文章が書き換わっているのが見える その段落は相手に任せて、自分は先に第4段落を直す 相手が書き終えたところで、第3段落について質問する名前付きカーソルは、相手の作業を把握する]]></content>
+        <published>2026-12-27T10:58:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Progressive Disclosure | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Progressive_Disclosure</id>
+        <link href="https://scrapbox.io/shokai/Progressive_Disclosure"/>
+        <link rel="enclosure" href="https://scrapbox.io/files/6b30ecf8224aec4fe13cabef.png?type=thumbnail" type="image/png"/>
+        <updated>2026-12-27T10:48:27.000Z</updated>
+        <summary type="html"><![CDATA[段階的開示最初はよく使う選択肢を見せ、詳しい設定や説明は必要になった時に開けるようにするHCIの設計手法 Jakob Nielsen (2006) Progressive Disclosure設計指針としての初期の用例 Apple Computerは1992年のMacintosh Human Interface Guidelinesで、Progressive Disclosureという名前で、ダイ]]></summary>
+        <content type="html"><![CDATA[段階的開示最初はよく使う選択肢を見せ、詳しい設定や説明は必要になった時に開けるようにするHCIの設計手法 Jakob Nielsen (2006) Progressive Disclosure設計指針としての初期の用例 Apple Computerは1992年のMacintosh Human Interface Guidelinesで、Progressive Disclosureという名前で、ダイアログに主要な選択肢を先に表示する設計を勧めている Jakob Nielsenは2006年の「Progressive Disclosure」で、どの機能を最初に見せ、どれを次の画面に置くかを解説した この用語を最初に提唱した個人は特定できていないChatGPT.icon例：Macintoshの検索ダイアログ（1992年のガイドライン、図3-1） 最初は検索語を入力する欄が一つ。名前で探すだけなら、そのまま検索できる 「More Choices」を押すと同じダイアログが広がり、検索対象や一致条件を指定できる 「Fewer Choices」を押すと、元の簡単な表示に戻る社内向けには必要なタイミング]]></content>
+        <published>2026-12-27T10:48:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Information Foraging Theory | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Information_Foraging_Theory</id>
+        <link href="https://scrapbox.io/shokai/Information_Foraging_Theory"/>
+        <link rel="enclosure" href="https://scrapbox.io/files/6b30ecc2224aec4fe13cab42.png?type=thumbnail" type="image/png"/>
+        <updated>2026-12-27T10:47:31.000Z</updated>
+        <summary type="html"><![CDATA[情報採餌理論動物が餌を探す行動をモデルに、人が時間や手間に対してできるだけ多くの役立つ情報を得ようとする探索行動を説明する理論 Pirolli &amp; Card (1999) Information Foraging Information Scent — Nielsen Norman GroupPeter PirolliとStuart CardがCHI 1995の論文Information Fora]]></summary>
+        <content type="html"><![CDATA[情報採餌理論動物が餌を探す行動をモデルに、人が時間や手間に対してできるだけ多くの役立つ情報を得ようとする探索行動を説明する理論 Pirolli &amp; Card (1999) Information Foraging Information Scent — Nielsen Norman GroupPeter PirolliとStuart CardがCHI 1995の論文Information Foraging in Information Access Environmentsで提唱した 1999年に同じ2人が『Psychological Review』の論文「Information Foraging」で理論を体系化した技術情報のニュースレターを書くアナリストの仕事を観察した例 月に約50冊の業界誌が回ってくる。記事は約500本、全部読むと約210時間かかると著者らは見積もった アナリストは記事のタイトルを見たり本文を流し読みしたりして、コピーしておきたい記事に印を付ける 全文を読む前に「この記事は役に立ちそうだ」と判断する手がかりが、情報の匂い（Information Scent） 記事]]></content>
+        <published>2026-12-27T10:47:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Information Scent | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Information_Scent</id>
+        <link href="https://scrapbox.io/shokai/Information_Scent"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T10:46:25.000Z</updated>
+        <summary type="html"><![CDATA[情報の匂いリンクの文言や周囲の説明から感じ取れる、リンク先に目当ての情報がありそうな度合い 同じリンクでも、何を探しているかによって匂いの強さは変わる 匂いが強くても、実際に辿ってみると目当ての情報がないこともあるPeter PirolliとStuart Cardは1999年の論文Information Foragingで、手元の手がかりから情報源の価値を推定する仕組みをInformation F]]></summary>
+        <content type="html"><![CDATA[情報の匂いリンクの文言や周囲の説明から感じ取れる、リンク先に目当ての情報がありそうな度合い 同じリンクでも、何を探しているかによって匂いの強さは変わる 匂いが強くても、実際に辿ってみると目当ての情報がないこともあるPeter PirolliとStuart Cardは1999年の論文Information Foragingで、手元の手がかりから情報源の価値を推定する仕組みをInformation Foraging Theoryの一部として論じた例：映画『アンツ』のポスターを4枚探す実験 Cardらは、参加者に考えていることを声に出しながらWebを検索してもらった（発話法） 「これだ、アンツの映画ポスターだ」という趣旨の発言を、匂いが強い時の例に挙げている 「でもアンツのことは何も載っていない」という趣旨の発言は、匂いが弱い時の例 実験全体では、同じサイト内を何ページか辿った後、匂いが弱まると別のサイトや検索エンジンに移る傾向があった Cardほか (2001) Information Scent as a Driver of Web Behavior Graphs, 図5Signifie]]></content>
+        <published>2026-12-27T10:46:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ServiceWorkerとCacheによるSPAの高速化、オフラインモード | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/ServiceWorker%E3%81%A8Cache%E3%81%AB%E3%82%88%E3%82%8BSPA%E3%81%AE%E9%AB%98%E9%80%9F%E5%8C%96%E3%80%81%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%89</id>
+        <link href="https://scrapbox.io/shokai/ServiceWorker%E3%81%A8Cache%E3%81%AB%E3%82%88%E3%82%8BSPA%E3%81%AE%E9%AB%98%E9%80%9F%E5%8C%96%E3%80%81%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%89"/>
+        <link rel="enclosure" href="https://scrapbox.io/files/6ad0b17e6bd7d205ec7a8792.png?type=thumbnail" type="image/png"/>
+        <updated>2026-12-27T10:41:45.000Z</updated>
+        <summary type="html"><![CDATA[Cosenseの中で、ServiceWorkerを使って何やってるか解説する FGNエンジニアMeetup vol.1の発表資料こんにちは shokaiですshokai.icon Scrapboxを作っています 横浜の自宅から京都にリモートワークしている 福岡のほうが京都より安いし近い✈️詳細な実装の話 /daiiz/ServiceWorkerを用いたキャッシング戦略 ~Wikiアプリケーションを]]></summary>
+        <content type="html"><![CDATA[Cosenseの中で、ServiceWorkerを使って何やってるか解説する FGNエンジニアMeetup vol.1の発表資料こんにちは shokaiですshokai.icon Scrapboxを作っています 横浜の自宅から京都にリモートワークしている 福岡のほうが京都より安いし近い✈️詳細な実装の話 /daiiz/ServiceWorkerを用いたキャッシング戦略 ~Wikiアプリケーションを例に~ by daiiz.icon 半年ぐらい前の資料 これをアップデートしつつ、もう一度噛み砕いて説明したいshokai.icon 普通のSPAを高速化したり、オフライン対応したりする事を考える どこから手を付けるべきか？]]></content>
+        <published>2026-12-27T10:41:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テリー・ウィノグラード | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%BC%E3%83%89</id>
+        <link href="https://scrapbox.io/shokai/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%BC%E3%83%89"/>
+        <link rel="enclosure" href="https://gyazo.com/d2057bd876aaffbbed387d91003ee4f4/max_size/2000" type="image//d2057bd876aaffbbed387d91003ee4f4/max_size/2000"/>
+        <updated>2026-12-27T10:40:05.000Z</updated>
+        <summary type="html"><![CDATA[Terry Winogradアメリカのコンピュータ科学者。スタンフォード大学名誉教授 自然言語理解の研究から、Human-Computer Interaction、インタラクションデザインの研究へ移った 2011年に、ACM SIGCHIのLifetime Research Awardを受賞したフェルナンド・フローレスとの共著『Understanding Computers and Cogniti]]></summary>
+        <content type="html"><![CDATA[Terry Winogradアメリカのコンピュータ科学者。スタンフォード大学名誉教授 自然言語理解の研究から、Human-Computer Interaction、インタラクションデザインの研究へ移った 2011年に、ACM SIGCHIのLifetime Research Awardを受賞したフェルナンド・フローレスとの共著『Understanding Computers and Cognition: A New Foundation for Design』を1986年に出した 邦訳は『コンピュータと認知を理解する 人工知能の限界と新しい設計理念』。平賀譲訳、産業図書、1989年 ハイデガーの哲学などを踏まえ、人間の実践・言語・背景からコンピュータの設計を考える ブレイクダウン (HCI)を予測し、対処できるようにする事を、設計の課題として論じた 後にSusanne Bødkerが、ブレイクダウンの概念を活動理論に基づくHCIの分析に取り入れた出典。2026/11/29に調べたChatGPT.icon Stanford Profiles Understanding Computers]]></content>
+        <published>2026-12-27T10:40:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[You Can't Force People to Fix Things: An Interview with Colin Percival | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/27/hn-51072289/</id>
+        <link href="https://simonwillison.net/2026/Dec/27/hn-51072289/"/>
+        <updated>2026-12-27T10:05:56.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=51035138#51072289"&gt;My comment&lt;/a&gt; on &lt;a href="https://news.ycombinator.com/item?id=51035138"&gt;You Can&amp;#x27;t Force People to Fix Things: An Interview w]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=51035138#51072289"&gt;My comment&lt;/a&gt; on &lt;a href="https://news.ycombinator.com/item?id=51035138"&gt;You Can&amp;#x27;t Force People to Fix Things: An Interview with Colin Percival&lt;/a&gt; &amp;mdash; Hacker News.&lt;/p&gt;&lt;p&gt;Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.&lt;/p&gt;&lt;p&gt;It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a s]]></content>
+        <published>2026-12-27T10:05:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ブレイクダウン (HCI) | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3_(HCI)</id>
+        <link href="https://scrapbox.io/shokai/%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3_(HCI)"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:29.000Z</updated>
+        <summary type="html"><![CDATA[BreakdownHCIにおいて、道具が作業を媒介しなくなって作業が中断し、道具そのものやその一部が行為の対象になる事 Susanne Bødkerが1993年の論文で書いた説明である。Breakdownという用語は、テリー・ウィノグラードとフェルナンド・フローレスの本から取り入れている ブレイクダウンは、focus shiftつまり注意の移動の一種である例：レポートを作りたいのに、検索条件の書き]]></summary>
+        <content type="html"><![CDATA[BreakdownHCIにおいて、道具が作業を媒介しなくなって作業が中断し、道具そのものやその一部が行為の対象になる事 Susanne Bødkerが1993年の論文で書いた説明である。Breakdownという用語は、テリー・ウィノグラードとフェルナンド・フローレスの本から取り入れている ブレイクダウンは、focus shiftつまり注意の移動の一種である例：レポートを作りたいのに、検索条件の書き方が分からない Susanne Bødkerが1993年の論文で分析した業務システムVIRKの利用場面 利用者はレポートに何を載せるか考えていた 検索条件を入力するところで手が止まる。どんな値をどんな書式で入力できるか、画面からは分からない レポートの内容から、入力欄の使い方やマニュアルの記述例に注意が移る 記述例を手がかりに条件を指定できると、再び画面上のレポートの出来に注意が戻る この間、レポートを作るために使っていた道具そのものが、使い方を調べる対象になっている思想的背景 ハイデガーは『存在と時間』第16節で、道具が使えない時、必要な物が無い時、何かが邪魔になる時を論じた Ready t]]></content>
+        <published>2026-12-27T09:51:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[活動理論 | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E6%B4%BB%E5%8B%95%E7%90%86%E8%AB%96</id>
+        <link href="https://scrapbox.io/shokai/%E6%B4%BB%E5%8B%95%E7%90%86%E8%AB%96"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:27.000Z</updated>
+        <summary type="html"><![CDATA[Activity Theory / Cultural-Historical Activity Theory (CHAT)人間の心理や意識を、対象に向けられた社会的・歴史的な活動との関係から理解する理論 20世紀のソ連の心理学から生まれた。レフ・ヴィゴツキーの文化歴史的心理学と、カール・マルクスの実践についての思想を背景に、A. N. レオンチェフが活動の構造を体系化した レオンチェフは、心理を刺激]]></summary>
+        <content type="html"><![CDATA[Activity Theory / Cultural-Historical Activity Theory (CHAT)人間の心理や意識を、対象に向けられた社会的・歴史的な活動との関係から理解する理論 20世紀のソ連の心理学から生まれた。レフ・ヴィゴツキーの文化歴史的心理学と、カール・マルクスの実践についての思想を背景に、A. N. レオンチェフが活動の構造を体系化した レオンチェフは、心理を刺激と反応の2項で説明する図式を批判し、両者を媒介する主体の活動を加えた3項で説明したレオンチェフによる活動の3つの分析水準 『Activity, Consciousness, and Personality 第3章』（英訳1978年）第5節で、レオンチェフが以下の区別を示した Activityは活動で、Motiveつまり動機に対応する 欲求を満たす対象が、その活動の動機になる。対象が違えば、別のActivityである Actionは行為で、Goalつまり目標に対応する 達成したい結果を意識し、その目標に従って進む過程である Operationは操作で、Conditionsつまり条件に対応する A]]></content>
+        <published>2026-12-27T09:51:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HCI | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/HCI</id>
+        <link href="https://scrapbox.io/shokai/HCI"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:24.000Z</updated>
+        <summary type="html"><![CDATA[Human-Computer Interactionの略称人とコンピュータの相互作用を扱う研究分野 人がコンピュータをどう使い、それによって人の行動や考え方がどう変わるかを調べる 人が使うシステムを設計・実装・評価する ACMのコンピュータサイエンス教育課程におけるHCIの説明（CS2013）コンピューターサイエンス、ユーザーインタフェース、人間工学、デザイン、認知心理学、社会学などにまたがる大き]]></summary>
+        <content type="html"><![CDATA[Human-Computer Interactionの略称人とコンピュータの相互作用を扱う研究分野 人がコンピュータをどう使い、それによって人の行動や考え方がどう変わるかを調べる 人が使うシステムを設計・実装・評価する ACMのコンピュータサイエンス教育課程におけるHCIの説明（CS2013）コンピューターサイエンス、ユーザーインタフェース、人間工学、デザイン、認知心理学、社会学などにまたがる大きな分野 代表的な国際会議にCHIがある]]></content>
+        <published>2026-12-27T09:51:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cognitive Artifacts | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Cognitive_Artifacts</id>
+        <link href="https://scrapbox.io/shokai/Cognitive_Artifacts"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:14.000Z</updated>
+        <summary type="html"><![CDATA[認知的人工物情報を保持したり、表示したり、操作したりすることで、人の認知活動を助ける道具 道具を使うと、利用者がやるべき作業そのものが変わる Donald Norman (1991) Cognitive ArtifactsD. A. ノーマンが1991年にJohn M. Carroll編『Designing Interaction: Psychology at the Human-Computer]]></summary>
+        <content type="html"><![CDATA[認知的人工物情報を保持したり、表示したり、操作したりすることで、人の認知活動を助ける道具 道具を使うと、利用者がやるべき作業そのものが変わる Donald Norman (1991) Cognitive ArtifactsD. A. ノーマンが1991年にJohn M. Carroll編『Designing Interaction: Psychology at the Human-Computer Interface』所収の「Cognitive Artifacts」で定義した 道具を含むシステム全体の能力がどう変わるかと、使う人が行う課題がどう変わるかを分けて論じた例：ノーマンが挙げた旅客機のパイロットのチェックリスト（本文PDFの3ページ目） 飛行の重要な段階に入る前に、パイロットがチェックリストで確認する System View（図2.1）では、記憶だけに頼る時より確認漏れを減らせる Personal View（図2.2）では、パイロットの作業が変わる。全項目を思い出す代わりに、必要な時にリストを見ることを覚えておき、各項目を読んで確認する 上はSystem Viewとして、パイロ]]></content>
+        <published>2026-12-27T09:51:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Distributed Cognition | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Distributed_Cognition</id>
+        <link href="https://scrapbox.io/shokai/Distributed_Cognition"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:12.000Z</updated>
+        <summary type="html"><![CDATA[分散認知人や道具の間で情報がどう受け渡され、形を変え、判断に使われるかを、ひとまとまりの認知システムとして研究する考え方 HCIでは、人が道具を使って仕事をする場面を分析するのに使われる Edwin Hutchinsが船の航海を例に『Cognition in the Wild』（1995年）で体系化した 船の位置を割り出す過程を、乗組員の分業や、観測値が記録用紙や海図に移されていく過程まで含めて分]]></summary>
+        <content type="html"><![CDATA[分散認知人や道具の間で情報がどう受け渡され、形を変え、判断に使われるかを、ひとまとまりの認知システムとして研究する考え方 HCIでは、人が道具を使って仕事をする場面を分析するのに使われる Edwin Hutchinsが船の航海を例に『Cognition in the Wild』（1995年）で体系化した 船の位置を割り出す過程を、乗組員の分業や、観測値が記録用紙や海図に移されていく過程まで含めて分析した例：船の現在位置を海図上に求める（Cognition in the Wild 第4章 Example 3、図4.7） 観測係が陸上の目印の方位を測って、電話で記録係に伝える 記録係が数値を書き取り、作図係が海図に線を引く。複数の目印から引いた線が交わるあたりが船の位置になる 線が一点に集まらず大きな三角形になっていることに作図係が気づいた 作図係は海図を指しながら、船の真横にある目印は方位が急に変わるので先に測ってほしいと記録係に伝えた 海図が見えない観測係には、記録係から「真横の目印を先に測って」と指示が届いた 観測値が海図の線になり、線のずれが次の観測手順を変えた。船の位置を求める仕]]></content>
+        <published>2026-12-27T09:51:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エスノグラフィマッピング | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E3%82%A8%E3%82%B9%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0</id>
+        <link href="https://scrapbox.io/shokai/%E3%82%A8%E3%82%B9%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:10.000Z</updated>
+        <summary type="html"><![CDATA[Ethnographic mappingエスノグラフィーで観察した行動を、その場にいた人や道具の配置、移動経路と一緒に地図や図に記録する Ethnographic Interventions: A Strategy and Experiments in Mapping Sociospatial Practices調査法としての位置づけ エスノグラフィーのフィールドワークで用いられてきた手法 最初の]]></summary>
+        <content type="html"><![CDATA[Ethnographic mappingエスノグラフィーで観察した行動を、その場にいた人や道具の配置、移動経路と一緒に地図や図に記録する Ethnographic Interventions: A Strategy and Experiments in Mapping Sociospatial Practices調査法としての位置づけ エスノグラフィーのフィールドワークで用いられてきた手法 最初の提唱者は特定できていない Jean J. SchensulとMargaret D. LeCompteはEssential Ethnographic Methods: A Mixed Methods Approach 第2版（2013年）で、調査地に入った時に現場の社会的・文化的な特徴をつかむための観察手法の一つとしてethnographic mappingを解説している例 受付で来訪者が何度も行き先を尋ねている 入口、案内板、受付、来訪者が立ち止まった場所を見取り図に描き込む 入口から受付までは案内板が柱の陰に隠れる、といった事情を行動と結びつけて検討できる Essential Ethnogr]]></content>
+        <published>2026-12-27T09:51:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[focus shift | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/focus_shift</id>
+        <link href="https://scrapbox.io/shokai/focus_shift"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:08.000Z</updated>
+        <summary type="html"><![CDATA[注意（意識）対象が切り替わる、あるいは意図して切り替える事きっかけは色々ある 他人に教える 言語化をするため、俯瞰的・客観的な視点で自分を見てしまう 普段一人で作業している時とは違う状態になる 発話法ではこれに注意しなければならない。発話させているユーザーは普段の状態ではないshokai.icon 失敗・エラー・例外の発生 ブレイクダウン (HCI)、Present at handなどで解説してい]]></summary>
+        <content type="html"><![CDATA[注意（意識）対象が切り替わる、あるいは意図して切り替える事きっかけは色々ある 他人に教える 言語化をするため、俯瞰的・客観的な視点で自分を見てしまう 普段一人で作業している時とは違う状態になる 発話法ではこれに注意しなければならない。発話させているユーザーは普段の状態ではないshokai.icon 失敗・エラー・例外の発生 ブレイクダウン (HCI)、Present at handなどで解説している]]></content>
+        <published>2026-12-27T09:51:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[発話法 | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E7%99%BA%E8%A9%B1%E6%B3%95</id>
+        <link href="https://scrapbox.io/shokai/%E7%99%BA%E8%A9%B1%E6%B3%95"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:07.000Z</updated>
+        <summary type="html"><![CDATA[思考発話法、Think aloud課題に取り組んでいる人に、その時に頭に浮かんでいることを声に出してもらう方法 ユーザビリティテストで使う。操作の観察だけでは分かりにくい、利用者が何に気づき、どう解釈したかを知る手がかりになる例：Clayton Lewis・John Rieman『Task-Centered User Interface Design』第5章 pp.83–84 法律事務所向けのコン]]></summary>
+        <content type="html"><![CDATA[思考発話法、Think aloud課題に取り組んでいる人に、その時に頭に浮かんでいることを声に出してもらう方法 ユーザビリティテストで使う。操作の観察だけでは分かりにくい、利用者が何に気づき、どう解釈したかを知る手がかりになる例：Clayton Lewis・John Rieman『Task-Centered User Interface Design』第5章 pp.83–84 法律事務所向けのコンピュータのテストで、利用者が画面の用語を読み違えた 設計者は、利用者が値を設定できる項目を指して、画面のメッセージや説明書にparameter（パラメーター）と書いていた 利用者が声に出して読むと、perimeter（周囲の長さ）と読んでいた 設計者にはなじみのある用語が利用者には通じていない可能性に、発音から気づけた発話を促す時の注意 黙っている時に「今、頭に浮かんでいることを声に出してください」と促す 「なぜそうしたのですか」と逐一尋ねると、理由を考えて説明する作業が加わり、課題への取り組み方が変わることがある 発話の求め方が課題の成績に及ぼす影響を調べたメタ分析（2011年） focus]]></content>
+        <published>2026-12-27T09:51:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ユーザビリティテスト | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%83%86%E3%82%B9%E3%83%88</id>
+        <link href="https://scrapbox.io/shokai/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%83%86%E3%82%B9%E3%83%88"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:05.000Z</updated>
+        <summary type="html"><![CDATA[Usability testing想定する利用者に実際に道具を使って課題に取り組んでもらい、どこで困るか、何が手がかりになったかを観察するHCIの評価手法 Usability (User) Testing 101 — Nielsen Norman GroupHCIでの初期の定式化 IBMのJohn D. GouldとClayton Lewisは、1985年のDesigning for Usabil]]></summary>
+        <content type="html"><![CDATA[Usability testing想定する利用者に実際に道具を使って課題に取り組んでもらい、どこで困るか、何が手がかりになったかを観察するHCIの評価手法 Usability (User) Testing 101 — Nielsen Norman GroupHCIでの初期の定式化 IBMのJohn D. GouldとClayton Lewisは、1985年のDesigning for Usability: Key Principles and What Designers Thinkで、設計の3原則の一つに実測（empirical measurement）を挙げた 開発の早い段階から、想定する利用者に試作品で実際の仕事をしてもらい、作業の結果と反応を観察・記録・分析することを提案した この論文以前にも利用者に実際の作業をしてもらう評価の実践例がある例：IBMの音声メッセージシステムADSで、録音の途中に音声を挿入する時 「コメントを追加する」という音声案内を初めて使う人に聞いてもらった 他の人から届いたメッセージにコメントを付ける時には意味が通じる 自分が録音している途中のメッセージだ]]></content>
+        <published>2026-12-27T09:51:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Signifier | 橋本商会 - Cosense]]></title>
+        <id>https://scrapbox.io/shokai/Signifier</id>
+        <link href="https://scrapbox.io/shokai/Signifier"/>
+        <link rel="enclosure" href="https://scrapbox.io/assets/img/content-logo.png" type="image/png"/>
+        <updated>2026-12-27T09:51:03.000Z</updated>
+        <summary type="html"><![CDATA[行為の手がかり ユーザーインタフェースを通じて、デザイナーが利用者に操作方法・使用方法を知覚・推測させるのに使うD. A. ノーマンが2008年に『interactions』誌のSignifiers, not affordancesで提案した ジェームズ・J・ギブソンのアフォーダンスという言葉を、ノーマンは異なる意味で借用してしまい、そちらの方が広まってしまった為 元々のアフォーダンス 行為の可能]]></summary>
+        <content type="html"><![CDATA[行為の手がかり ユーザーインタフェースを通じて、デザイナーが利用者に操作方法・使用方法を知覚・推測させるのに使うD. A. ノーマンが2008年に『interactions』誌のSignifiers, not affordancesで提案した ジェームズ・J・ギブソンのアフォーダンスという言葉を、ノーマンは異なる意味で借用してしまい、そちらの方が広まってしまった為 元々のアフォーダンス 行為の可能性 ギブソンの方 Signifier どこでどう行為できるかを知覚させる手がかり ノーマンがこれまでアフォーダンスと呼んでいた物の、新名称ノーマンが同じ論文で挙げた、駅のホームの例 駅まで走ってきたら、ホームに電車がいない。まだ来ていないのか、もう行ってしまったのか？ 大勢の人が待っていれば、まだ来ていなさそうだ 誰もいなければ、乗り遅れたのかもしれない 乗客は後から来る人に電車の運行状況を知らせるために立っているわけではない こんなふうに、人がいる事も、いない事も、意図せずSignifierになる]]></content>
+        <published>2026-12-27T09:51:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO | Latent Space]]></title>
+        <id>https://latent.space/p/goodfire-2/</id>
+        <link href="https://latent.space/p/goodfire-2/"/>
+        <link rel="enclosure" href="https://latent.space/og/card/post/goodfire-2/3f5f9b59fd40b7e4faf5e1db9aed807ac20af754722ad115d705bc2cd9b504af.png" type="image/png"/>
+        <updated>2026-12-26T23:44:20.000Z</updated>
+        <summary type="html"><![CDATA[Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a]]></summary>
+        <content type="html"><![CDATA[Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...]]></content>
+        <author>
+            <name>Latent.Space</name>
+        </author>
+        <published>2026-12-26T23:44:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める | Timee Product Team Blog]]></title>
+        <id>https://tech.timee.co.jp/entry/2026/12/26/163047</id>
+        <link href="https://tech.timee.co.jp/entry/2026/12/26/163047"/>
+        <link rel="enclosure" href="https://ogimage.blog.st-hatena.com/26006613497622710/14729835035359966951/1798272166" type="image//26006613497622710/14729835035359966951/1798272166"/>
+        <updated>2026-12-26T07:30:47.000Z</updated>
+        <summary type="html"><![CDATA[はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直す]]></summary>
+        <content type="html"><![CDATA[はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直すべきか」は見えてきません。 そこで大切になるのが、ランタイムコンテキストです。脆弱なパッケージがイメージに含まれているという情報だけでなく、そのコンテナが本番で動いているか、パッケージが実際に読み込ま…]]></content>
+        <published>2026-12-26T07:30:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Sholto Douglas, Anthropic | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/26/sholto-douglas/</id>
+        <link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/"/>
+        <updated>2026-12-26T05:10:47.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;blockquote cite="https://twitter.com/_sholtodouglas/status/2136543791209455758"&gt;&lt;p&gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. Th]]></summary>
+        <content type="html"><![CDATA[ &lt;blockquote cite="https://twitter.com/_sholtodouglas/status/2136543791209455758"&gt;&lt;p&gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see &lt;a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent"&gt;p]]></content>
+        <published>2026-12-26T05:10:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[タイミーアドベントカレンダー2026運営を支える技術 ― Devin AppsとNotion AIで運営を楽にする | Timee Product Team Blog]]></title>
+        <id>https://tech.timee.co.jp/entry/2026/12/26/090000</id>
+        <link href="https://tech.timee.co.jp/entry/2026/12/26/090000"/>
+        <link rel="enclosure" href="https://cdn.image.st-hatena.com/image/scale/d18fe32d030c5b9df4b20f4c89411f6b1ac65756/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fe%2Feuglena1215%2F20261223%2F20261223144622.png" type="image/png"/>
+        <updated>2026-12-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、タイミーの新谷（@euglena1215）です。今年のアドベントカレンダーの運営を担当しました。 Timee Product Advent Calendar 2026は、2つのトラックで合計50記事を公開する企画です。運営メンバー3人で執筆者への連絡に加え、原稿のレビューや広報チェック、公開までの進行状況を把握する必要があります。50記事が同時並行で進む中、最新の状態を共有するだけでも]]></summary>
+        <content type="html"><![CDATA[こんにちは、タイミーの新谷（@euglena1215）です。今年のアドベントカレンダーの運営を担当しました。 Timee Product Advent Calendar 2026は、2つのトラックで合計50記事を公開する企画です。運営メンバー3人で執筆者への連絡に加え、原稿のレビューや広報チェック、公開までの進行状況を把握する必要があります。50記事が同時並行で進む中、最新の状態を共有するだけでも大変になると考え、管理方法を検討しました。 当初は普段からよく使っているNotionでの管理も考えましたが、記事の状態を手動で更新し続けるには限界があると感じていました。記事の確認依頼はすでにSlac…]]></content>
+        <published>2026-12-26T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pelican brass band Christmas carols | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</id>
+        <link href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/pelican-carols.webp" type="image/webp"/>
+        <updated>2026-12-25T15:45:33.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;For Christmas Day, I had Claude (Opus 5.6) create this &lt;a href="https://static.simonwillison.net/static/2026/pelican-carols/index.html"&gt;animated scene&lt;/a&gt; of a pelican brass band performing classi]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;For Christmas Day, I had Claude (Opus 5.6) create this &lt;a href="https://static.simonwillison.net/static/2026/pelican-carols/index.html"&gt;animated scene&lt;/a&gt; of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.&lt;/p&gt;&lt;p&gt;&lt;a href="https://static.simonwillison.net/static/2026/pelican-carols/index.html"&gt;&lt;img alt="Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves fo]]></content>
+        <published>2026-12-25T15:45:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I build and release Datasette plugins (Datasette Advent Day 25) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</id>
+        <link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-25T11:31:54.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-25-building-datasette-plugins"&gt;How I build and release Datasette plugins (Datasette Advent Day 25)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;My full process for building and]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-25-building-datasette-plugins"&gt;How I build and release Datasette plugins (Datasette Advent Day 25)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;My full process for building and shipping a new Datasette plugin, using the &lt;a href="https://github.com/simonw/datasette-plugin"&gt;datasette-plugin cookiecutter template&lt;/a&gt;, GitHub Actions, and a little bit of help from Claude Code.&lt;/p&gt;&lt;p&gt;The plugin built in the video is &lt;a href="https://github.com/datasette/datasette-sparklines"&gt;d]]></content>
+        <published>2026-12-25T11:31:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【＠HitZine新着動画】「からあげクン」が愛され続けるヒットの秘訣は？その秘密を大公開 | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78432</id>
+        <link href="https://markezine.jp/article/detail/78432"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78432/78432_OGP.png" type="image/png"/>
+        <updated>2026-12-25T09:20:00.000Z</updated>
+        <published>2026-12-25T09:20:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-sparklines 0.1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</id>
+        <link href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/datasette-sparklines.webp" type="image/webp"/>
+        <updated>2026-12-25T08:57:27.000Z</updated>
+        <summary type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-sparklines/releases/tag/0.1"&gt;datasette-sparklines 0.1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;The plugin I built while recording &lt;a href="https://simon]]></summary>
+        <content type="html"><![CDATA[ &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-sparklines/releases/tag/0.1"&gt;datasette-sparklines 0.1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;The plugin I built while recording &lt;a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"&gt;this video&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;img alt="A table with names of packages and sparklines showing their daily downloads." src="https://static.simonwillison.net/static/2026/datasette-sparklines.webp" /&gt;&lt;/p&gt; &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/dat]]></content>
+        <published>2026-12-25T08:57:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【完了】ブレインパッド アドベントカレンダー2026が終了しました！ | Platinum Data Blog by BrainPad ブレインパッド]]></title>
+        <id>https://blog.brainpad.co.jp/entry/2026/12/25/163000</id>
+        <link href="https://blog.brainpad.co.jp/entry/2026/12/25/163000"/>
+        <link rel="enclosure" href="https://cdn.image.st-hatena.com/image/scale/2a49453372a4381e4ce235df2495182d93ab98f9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbrainpad-inc%2F20261223%2F20261223110110.png" type="image/png"/>
+        <updated>2026-12-25T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月1日に開始した、ブレインパッドのアドベントカレンダー2026。今年もデータサイエンティストやエンジニアを中心に、たくさんの社員が読み応えのある記事を執筆してくれました！こんにちは、広報です。12月1日から毎日バトンを渡し続けてきた「ブレインパッド アドベントカレンダー2026」、今年もたくさんの記事を皆さまにお届けすることができました。記事を執筆した社員の皆さま、お疲れ様でした！！]]></summary>
+        <content type="html"><![CDATA[2026年12月1日に開始した、ブレインパッドのアドベントカレンダー2026。今年もデータサイエンティストやエンジニアを中心に、たくさんの社員が読み応えのある記事を執筆してくれました！こんにちは、広報です。12月1日から毎日バトンを渡し続けてきた「ブレインパッド アドベントカレンダー2026」、今年もたくさんの記事を皆さまにお届けすることができました。記事を執筆した社員の皆さま、お疲れ様でした！！データサイエンティストやエンジニアを中心に、多岐にわたる職種の人が参加しているのが、ブレインパッドのアドベントカレンダーの特徴です。たくさんの記事が掲載されているので、年末年始のお休み中などにぜひご一読ください！qiita.com今年も1年、ブレインパッドの公式ブログ「Platinum Data Blog」をご愛顧いただき、誠にありがとうございました。引き続き、2027年のブレインパッドの活躍をどうぞお楽しみに！！ブレインパッドでは、アドベントカレンダーでご紹介しているような技術を使った取り組みを積極的に実施しています。www.brainpad.co.jpwww.brainpad.co.jp]]></content>
+        <category label="データサイエンティスト"/>
+        <category label="エンジニア"/>
+        <category label="まなぶ"/>
+        <category label="ブレインパッドの日常"/>
+        <published>2026-12-25T07:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ゲシェルとDNP、AI検索でのブランド認知を可視化する「Evertune」を国内展開 | MarkeZine:新着一覧]]></title>
+        <id>https://markezine.jp/article/detail/78430</id>
+        <link href="https://markezine.jp/article/detail/78430"/>
+        <link rel="enclosure" href="https://markezine.jp/static/images/article/78430/78430_OGP.jpg" type="image/jpg"/>
+        <updated>2026-12-25T07:25:00.000Z</updated>
+        <published>2026-12-25T07:25:00.000Z</published>
+    </entry>
+</feed>
